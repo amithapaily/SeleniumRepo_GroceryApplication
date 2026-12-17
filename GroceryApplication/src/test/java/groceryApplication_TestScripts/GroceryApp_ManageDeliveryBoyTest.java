@@ -1,0 +1,94 @@
+package groceryApplication_TestScripts;
+
+import java.io.IOException;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import groceryApplication_Base.GroceryApp_Base;
+import groceryApplication_Pages.GroceryApp_LoginPage;
+import groceryApplication_Pages.GroceryApp_ManageDeliveryBoyPage;
+import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
+import groceryApplication_Utilities.GroceryApp_RandomDataUtilities;
+
+public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
+{
+	@Test
+	public void verifyUserIsAbleToCreateNewDeliveryBoySuccessfully() throws IOException
+	{
+		//Creating object of LoginPage
+		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
+		
+		//Reading data from excel file
+		String userNameValue=GroceryApp_ExcelUtilities.readStringData(0,0,"LoginData");
+		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
+		
+		//Performing login operation
+		loginPage.enterUserName(userNameValue);
+		loginPage.enterPassword(passwordValue);
+		loginPage.clickLoginButton();
+		
+		//Creating object of ManageDeliveryBoyPage
+		GroceryApp_ManageDeliveryBoyPage manageDeliveryBoyPage=new GroceryApp_ManageDeliveryBoyPage(driver);
+		
+		//generating random data for adding new delivery boy using Faker class
+		GroceryApp_RandomDataUtilities randomDataUtilities=new GroceryApp_RandomDataUtilities();
+		String newDeliveryBoyName=randomDataUtilities.generateRandomName();
+		String newDeliveryBoyEmail=randomDataUtilities.generateRandomEmail();
+		String newDeliveryBoyPhone=randomDataUtilities.generateRandomPhoneNumber();
+		String newDeliveryBoyAddress=randomDataUtilities.generateRandomAddress();
+		String newDeliveryBoyUsername=randomDataUtilities.generateRandomUsername();
+		String newDeliveryBoyPassword=randomDataUtilities.generateRandomPassword();
+		
+		manageDeliveryBoyPage.clickManageDeliveryBoyLink();
+		manageDeliveryBoyPage.clickNewButton();
+		manageDeliveryBoyPage.enterNewDeliveryBoyName(newDeliveryBoyName);
+		manageDeliveryBoyPage.enterNewDeliveryBoyEmail(newDeliveryBoyEmail);
+		manageDeliveryBoyPage.enterNewDeliveryBoyPhone(newDeliveryBoyPhone);
+		manageDeliveryBoyPage.enterNewDeliveryBoyAddress(newDeliveryBoyAddress);
+		manageDeliveryBoyPage.enterNewDeliveryBoyUsername(newDeliveryBoyUsername);
+		manageDeliveryBoyPage.enterNewDeliveryBoyPassword(newDeliveryBoyPassword);
+		manageDeliveryBoyPage.clickSaveButton();
+		boolean isSuccessMessageDislayed=manageDeliveryBoyPage.verifyDeliveryBoyCreatedSuccessfullyMessageIsDisplayed();
+		Assert.assertTrue(isSuccessMessageDislayed,"New Delivery Boy is not created successfully");	
+	}
+	@Test
+	public void verifyUserIsAbleToSearchDeliveryBoySuccessfully() throws IOException, InterruptedException
+	{
+		//Creating object of LoginPage
+		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
+		
+		//Reading login data from excel file
+		String userNameValue=GroceryApp_ExcelUtilities.readStringData(0,0,"LoginData");
+		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
+		
+		//Performing login operation
+		loginPage.enterUserName(userNameValue);
+		loginPage.enterPassword(passwordValue);
+		loginPage.clickLoginButton();
+		
+		//Creating object of ManageDeliveryBoyPage
+		GroceryApp_ManageDeliveryBoyPage manageDeliveryBoyPage=new GroceryApp_ManageDeliveryBoyPage(driver);
+		
+		//Reading search delivery boy data from excel file
+		String searchDeliveryBoyName=GroceryApp_ExcelUtilities.readStringData(0,1,"ManageDeliveryBoyData");
+		String searchDeliveryBoyEmail=GroceryApp_ExcelUtilities.readStringData(1,1,"ManageDeliveryBoyData");
+		String searchDeliveryBoyPhone=GroceryApp_ExcelUtilities.readStringData(2,1,"ManageDeliveryBoyData");
+//		System.out.println(searchDeliveryBoyPhone);
+		
+		manageDeliveryBoyPage.clickManageDeliveryBoyLink();
+		manageDeliveryBoyPage.clickSearchButton();
+		manageDeliveryBoyPage.enterSearchDeliveryBoyName(searchDeliveryBoyName);
+		manageDeliveryBoyPage.enterSearchDeliveryBoyEmail(searchDeliveryBoyEmail);
+		manageDeliveryBoyPage.enterSearchDeliveryBoyPhone(searchDeliveryBoyPhone);
+		manageDeliveryBoyPage.clickSearchSubmitButton();
+		Thread.sleep(5000);
+		String actualDeliveryBoyName=manageDeliveryBoyPage.getDeliveryBoyNameFromSearchResults();
+		Assert.assertEquals(actualDeliveryBoyName, searchDeliveryBoyName,"Searched Delivery Boy Name is not displayed in the table");
+		String actualDeliveryBoyEmail=manageDeliveryBoyPage.getDeliveryBoyEmailFromSearchResults();
+		Assert.assertEquals(actualDeliveryBoyEmail, searchDeliveryBoyEmail,"Searched Delivery Boy Email is not displayed in the table");
+		String actualDeliveryBoyPhone=manageDeliveryBoyPage.getDeliveryBoyPhoneFromSearchResults();
+		Assert.assertEquals(actualDeliveryBoyPhone, searchDeliveryBoyPhone,"Searched Delivery Boy Phone is not displayed in the table");
+	}
+
+}

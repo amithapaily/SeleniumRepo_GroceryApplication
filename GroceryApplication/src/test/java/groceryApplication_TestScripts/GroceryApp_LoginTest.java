@@ -1,0 +1,77 @@
+package groceryApplication_TestScripts;
+
+import org.testng.annotations.Test;
+import java.io.IOException;
+
+import org.testng.Assert;
+
+import groceryApplication_Base.GroceryApp_Base;
+import groceryApplication_Pages.GroceryApp_LoginPage;
+import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
+
+public class GroceryApp_LoginTest extends GroceryApp_Base
+{
+	@Test
+	public void verifyUserLoginWithValidCredentials() throws IOException
+	{
+		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
+		
+		String userNameValue=GroceryApp_ExcelUtilities.readStringData(0,0,"LoginData");
+		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
+		
+		loginPage.enterUserName(userNameValue);
+		loginPage.enterPassword(passwordValue);
+		loginPage.clickLoginButton();
+		boolean dashboardIsDisplayed=loginPage.verifyDashboardIsDisplayed();
+		Assert.assertTrue(dashboardIsDisplayed,"User is unable to login with valid credentials");
+	}
+	
+	@Test
+	public void verifyUserLoginWithInvalidCredentials() throws IOException
+	{
+		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
+		
+		String userNameValue=GroceryApp_ExcelUtilities.readStringData(1,0,"LoginData");
+		String passwordValue=GroceryApp_ExcelUtilities.readStringData(1,1,"LoginData");
+		
+		loginPage.enterUserName(userNameValue);
+		loginPage.enterPassword(passwordValue);
+		loginPage.clickLoginButton();
+		String actualResult=loginPage.getLoginPageTitle();
+		String expectedResult="7rmart supermarket";
+		Assert.assertEquals(actualResult, expectedResult,"User is able to login with invalid credentials");
+	}
+	
+	@Test
+	public void verifyUserLoginWithInvalidUsernameAndValidPassword() throws IOException
+	{
+		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
+		
+		String userNameValue=GroceryApp_ExcelUtilities.readStringData(2,0,"LoginData");
+		String passwordValue=GroceryApp_ExcelUtilities.readStringData(2,1,"LoginData");
+		
+		loginPage.enterUserName(userNameValue);
+		loginPage.enterPassword(passwordValue);
+		loginPage.clickLoginButton();
+		String actualResult=loginPage.getLoginPageTitle();
+		String expectedResult="7rmart supermarket";
+		Assert.assertEquals(actualResult, expectedResult,"User is able to login with invalid username");
+	}
+	
+	
+	@Test
+	public void verifyUserLoginWithValidUsernameAndInvalidPassword() throws IOException
+	{
+		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
+		
+		String userNameValue=GroceryApp_ExcelUtilities.readStringData(3,0,"LoginData");
+		String passwordValue=GroceryApp_ExcelUtilities.readStringData(3,1,"LoginData");
+		
+		loginPage.enterUserName(userNameValue);
+		loginPage.enterPassword(passwordValue);
+		loginPage.clickLoginButton();
+		String actualResult=loginPage.getLoginPageTitle();
+		String expectedResult="7rmart supermarket";
+		Assert.assertEquals(actualResult, expectedResult,"User is able to login with invalid password");
+	}
+}
