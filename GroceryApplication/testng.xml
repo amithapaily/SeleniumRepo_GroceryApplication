@@ -15,6 +15,9 @@
 					<exclude name="verifyUserLoginWithInvalidUsernameAndValidPassword"></exclude> 
 				</methods>     -->
 			</class>
+			<class name="groceryApplication_TestScripts.GroceryApp_HomeTest"></class>
+			<class name="groceryApplication_TestScripts.GroceryApp_AdminUsersTest"></class>
+			<class name="groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest"></class>
 		</classes>
 	</test> <!--
 	Test -->

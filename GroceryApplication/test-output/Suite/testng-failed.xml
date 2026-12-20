@@ -6,13 +6,13 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
+      <class name="groceryApplication_TestScripts.GroceryApp_AdminUsersTest">
         <methods>
-          <include name="initializeBrowser"/>
+          <include name="verifyUserIsAbleToCreateNewAdminUserSuccessfully"/>
           <include name="closeBrowser"/>
-          <include name="verifyUserLoginWithInvalidCredentials"/>
+          <include name="initializeBrowser"/>
         </methods>
-      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_AdminUsersTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

@@ -1,60 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-19T21:53:59 EST" name="Suite" finished-at="2026-12-19T21:54:26 EST" duration-ms="26321">
+  <suite started-at="2026-12-19T22:14:54 EST" name="Suite" finished-at="2026-12-19T22:16:08 EST" duration-ms="73894">
     <groups>
     </groups>
-    <test started-at="2026-12-19T21:53:59 EST" name="Test" finished-at="2026-12-19T21:54:26 EST" duration-ms="26321">
-      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:53:59 EST" name="initializeBrowser" finished-at="2026-12-19T21:54:05 EST" duration-ms="5334" status="PASS">
+    <test started-at="2026-12-19T22:14:54 EST" name="Test" finished-at="2026-12-19T22:16:08 EST" duration-ms="73894">
+      <class name="groceryApplication_TestScripts.GroceryApp_HomeTest">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b]" started-at="2026-12-19T22:15:20 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:24 EST" duration-ms="4637" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:05 EST" name="verifyUserLoginWithValidCredentials" finished-at="2026-12-19T21:54:07 EST" duration-ms="2180" status="PASS">
+        <test-method signature="verifyUserIsAbleToLogOutSucessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b]" started-at="2026-12-19T22:15:24 EST" name="verifyUserIsAbleToLogOutSucessfully" description="User is trying to logout of the application" finished-at="2026-12-19T22:15:27 EST" duration-ms="2715" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyUserLoginWithValidCredentials -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:07 EST" name="closeBrowser" finished-at="2026-12-19T21:54:07 EST" duration-ms="2" status="PASS">
+        </test-method> <!-- verifyUserIsAbleToLogOutSucessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b]" started-at="2026-12-19T22:15:27 EST" name="closeBrowser" finished-at="2026-12-19T22:15:27 EST" duration-ms="109" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithValidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087] output={null}]]]>
+                <![CDATA[[TestResult name=verifyUserIsAbleToLogOutSucessfully status=SUCCESS method=GroceryApp_HomeTest.verifyUserIsAbleToLogOutSucessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:07 EST" name="initializeBrowser" finished-at="2026-12-19T21:54:11 EST" duration-ms="4646" status="PASS">
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_HomeTest -->
+      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:14:54 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:01 EST" duration-ms="7575" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:12 EST" name="verifyUserLoginWithInvalidCredentials" finished-at="2026-12-19T21:54:12 EST" duration-ms="779" status="FAIL">
-          <exception class="org.openqa.selenium.StaleElementReferenceException">
+        <test-method signature="verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:01 EST" name="verifyUserLoginWithValidCredentials" description="User is trying to login with valid username and password" finished-at="2026-12-19T22:15:04 EST" duration-ms="2294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithValidCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:04 EST" name="closeBrowser" finished-at="2026-12-19T22:15:04 EST" duration-ms="143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithValidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:04 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:08 EST" duration-ms="4423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:08 EST" name="verifyUserLoginWithInvalidCredentials" description="User is trying to login with invalid username and password" finished-at="2026-12-19T22:15:09 EST" duration-ms="690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:09 EST" name="closeBrowser" finished-at="2026-12-19T22:15:09 EST" duration-ms="115" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithInvalidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:09 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:13 EST" duration-ms="4384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:13 EST" name="verifyUserLoginWithInvalidUsernameAndValidPassword" description="User is trying to login with invalid username and valid password" finished-at="2026-12-19T22:15:14 EST" duration-ms="732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithInvalidUsernameAndValidPassword -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:14 EST" name="closeBrowser" finished-at="2026-12-19T22:15:14 EST" duration-ms="117" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithInvalidUsernameAndValidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:14 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:19 EST" duration-ms="4469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:19 EST" name="verifyUserLoginWithValidUsernameAndInvalidPassword" description="User is trying to login with valid username and invalid password" finished-at="2026-12-19T22:15:19 EST" duration-ms="731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithValidUsernameAndInvalidPassword -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:19 EST" name="closeBrowser" finished-at="2026-12-19T22:15:20 EST" duration-ms="113" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithValidUsernameAndInvalidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
+      <class name="groceryApplication_TestScripts.GroceryApp_AdminUsersTest">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:27 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:31 EST" duration-ms="4329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserIsAbleToCreateNewAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:31 EST" name="verifyUserIsAbleToCreateNewAdminUserSuccessfully" description="User is trying to create a new admin user" finished-at="2026-12-19T22:15:34 EST" duration-ms="2308" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
-              <![CDATA[stale element reference: stale element not found
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'alert-success')]"}
   (Session info: chrome=159.0.8154.108)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.27.0', revision: 'd6e718d134'
 System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [73daa7946e19aacd6da42cb221feff9d, getElementText {id=f.C1077C0B145AADF407969FA88E5923B3.d.EC29969FB87226E32AFA1F8B82BD21AC.e.25}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: /var/folders/gc/sph28y1x1cj...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65015}, goog:processID: 84107, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65015/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on mac (73daa7946e19aacd6da42cb221feff9d)] -> xpath: //b[text()='7rmart supermarket']]
-Session ID: 73daa7946e19aacd6da42cb221feff9d]]>
+Command: [44e27f2a4bd8112b7a5ceece8c071851, findElement {value=//div[contains(@class,'alert-success')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: /var/folders/gc/sph28y1x1cj...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65220}, goog:processID: 85059, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65220/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 44e27f2a4bd8112b7a5ceece8c071851]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'alert-success')]"}
   (Session info: chrome=159.0.8154.108)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.27.0', revision: 'd6e718d134'
 System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [73daa7946e19aacd6da42cb221feff9d, getElementText {id=f.C1077C0B145AADF407969FA88E5923B3.d.EC29969FB87226E32AFA1F8B82BD21AC.e.25}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: /var/folders/gc/sph28y1x1cj...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65015}, goog:processID: 84107, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65015/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on mac (73daa7946e19aacd6da42cb221feff9d)] -> xpath: //b[text()='7rmart supermarket']]
-Session ID: 73daa7946e19aacd6da42cb221feff9d
+Command: [44e27f2a4bd8112b7a5ceece8c071851, findElement {value=//div[contains(@class,'alert-success')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: /var/folders/gc/sph28y1x1cj...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65220}, goog:processID: 85059, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65220/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 44e27f2a4bd8112b7a5ceece8c071851
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
 at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -67,16 +145,15 @@ at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.ja
 at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
-at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:191)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:564)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-at com.sun.proxy.$Proxy14.getText(Unknown Source)
-at groceryApplication_Pages.GroceryApp_LoginPage.getLoginPageTitle(GroceryApp_LoginPage.java:36)
-at groceryApplication_TestScripts.GroceryApp_LoginTest.verifyUserLoginWithInvalidCredentials(GroceryApp_LoginTest.java:40)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy14.isDisplayed(Unknown Source)
+at groceryApplication_Pages.GroceryApp_AdminUsersPage.verifyUserCreatedSuccessfullyMessageIsDisplayed(GroceryApp_AdminUsersPage.java:60)
+at groceryApplication_TestScripts.GroceryApp_AdminUsersTest.verifyUserIsAbleToCreateNewAdminUserSuccessfully(GroceryApp_AdminUsersTest.java:51)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -107,60 +184,81 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyUserLoginWithInvalidCredentials -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:12 EST" name="closeBrowser" finished-at="2026-12-19T21:54:13 EST" duration-ms="484" status="PASS">
+        </test-method> <!-- verifyUserIsAbleToCreateNewAdminUserSuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:34 EST" name="closeBrowser" finished-at="2026-12-19T22:15:35 EST" duration-ms="1790" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithInvalidCredentials status=FAILURE method=GroceryApp_LoginTest.verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087] output={null}]]]>
+                <![CDATA[[TestResult name=verifyUserIsAbleToCreateNewAdminUserSuccessfully status=FAILURE method=GroceryApp_AdminUsersTest.verifyUserIsAbleToCreateNewAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:13 EST" name="initializeBrowser" finished-at="2026-12-19T21:54:18 EST" duration-ms="5344" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:35 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:40 EST" duration-ms="4371" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:18 EST" name="verifyUserLoginWithInvalidUsernameAndValidPassword" finished-at="2026-12-19T21:54:19 EST" duration-ms="1005" status="PASS">
+        <test-method signature="verifyUserIsAbleToSearchAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:40 EST" name="verifyUserIsAbleToSearchAdminUserSuccessfully" description="User is trying to search an already created admin user" finished-at="2026-12-19T22:15:47 EST" duration-ms="6983" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyUserLoginWithInvalidUsernameAndValidPassword -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:19 EST" name="closeBrowser" finished-at="2026-12-19T21:54:19 EST" duration-ms="0" status="PASS">
+        </test-method> <!-- verifyUserIsAbleToSearchAdminUserSuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:47 EST" name="closeBrowser" finished-at="2026-12-19T22:15:47 EST" duration-ms="123" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithInvalidUsernameAndValidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087] output={null}]]]>
+                <![CDATA[[TestResult name=verifyUserIsAbleToSearchAdminUserSuccessfully status=SUCCESS method=GroceryApp_AdminUsersTest.verifyUserIsAbleToSearchAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:19 EST" name="initializeBrowser" finished-at="2026-12-19T21:54:25 EST" duration-ms="5750" status="PASS">
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_AdminUsersTest -->
+      <class name="groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:47 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:51 EST" duration-ms="4282" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:25 EST" name="verifyUserLoginWithValidUsernameAndInvalidPassword" finished-at="2026-12-19T21:54:26 EST" duration-ms="735" status="PASS">
+        <test-method signature="verifyUserIsAbleToCreateNewDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:51 EST" name="verifyUserIsAbleToCreateNewDeliveryBoySuccessfully" description="User is trying to create a new delivery boy" finished-at="2026-12-19T22:15:55 EST" duration-ms="4102" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyUserLoginWithValidUsernameAndInvalidPassword -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087]" started-at="2026-12-19T21:54:26 EST" name="closeBrowser" finished-at="2026-12-19T21:54:26 EST" duration-ms="1" status="PASS">
+        </test-method> <!-- verifyUserIsAbleToCreateNewDeliveryBoySuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:55 EST" name="closeBrowser" finished-at="2026-12-19T22:15:55 EST" duration-ms="120" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithValidUsernameAndInvalidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@14028087] output={null}]]]>
+                <![CDATA[[TestResult name=verifyUserIsAbleToCreateNewDeliveryBoySuccessfully status=SUCCESS method=GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToCreateNewDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:55 EST" name="initializeBrowser" finished-at="2026-12-19T22:16:00 EST" duration-ms="4300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserIsAbleToSearchDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:16:00 EST" name="verifyUserIsAbleToSearchDeliveryBoySuccessfully" description="User is trying to search an already created delivery boy" finished-at="2026-12-19T22:16:07 EST" duration-ms="7745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToSearchDeliveryBoySuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:16:07 EST" name="closeBrowser" finished-at="2026-12-19T22:16:08 EST" duration-ms="133" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToSearchDeliveryBoySuccessfully status=SUCCESS method=GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToSearchDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

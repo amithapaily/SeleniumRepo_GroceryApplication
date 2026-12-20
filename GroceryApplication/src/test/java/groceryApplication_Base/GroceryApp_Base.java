@@ -33,7 +33,7 @@ public class GroceryApp_Base
 			screenshotutility.getScreenshot(driver, itestresult.getName());//call the getScreenshot method to take the screenshot of the failed test case. itestresult.getName() is used to get the name of the failed test case. This is used to create a unique name for the screenshot file by appending the failed test case name and timestamp to the file name. The screenshot file will be saved in the OutputScreenShot folder in the project directory.
 		}
 		// driver.close();
-		// driver.quit();
+		 driver.quit();
 	}
 }	
 
