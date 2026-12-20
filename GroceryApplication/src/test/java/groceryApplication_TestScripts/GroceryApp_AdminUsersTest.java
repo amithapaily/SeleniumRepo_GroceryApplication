@@ -13,7 +13,7 @@ import groceryApplication_Utilities.GroceryApp_RandomDataUtilities;
 
 public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 {
-	@Test
+	@Test(description="User is trying to create a new admin user")
 	public void verifyUserIsAbleToCreateNewAdminUserSuccessfully() throws IOException
 	{
 		//Creating object of LoginPage
@@ -52,7 +52,7 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		Assert.assertTrue(isSuccessMessageDislayed,"New Admin User is not created successfully");
 	}
 	
-	@Test
+	@Test(description="User is trying to search an already created admin user")
 	public void verifyUserIsAbleToSearchAdminUserSuccessfully() throws IOException, InterruptedException
 	{
 		//Creating object of LoginPage

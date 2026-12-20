@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest">
+      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
         <methods>
-          <include name="verifyUserIsAbleToSearchDeliveryBoySuccessfully"/>
-          <include name="initializeBrowser"/>
+          <include name="verifyUserLoginWithValidCredentials"/>
           <include name="closeBrowser"/>
+          <include name="initializeBrowser"/>
         </methods>
-      </class> <!-- groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest -->
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

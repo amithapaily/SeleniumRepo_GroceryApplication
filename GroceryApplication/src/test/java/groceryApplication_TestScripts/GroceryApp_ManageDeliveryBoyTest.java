@@ -13,7 +13,7 @@ import groceryApplication_Utilities.GroceryApp_RandomDataUtilities;
 
 public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 {
-	@Test
+	@Test(description="User is trying to create a new delivery boy")
 	public void verifyUserIsAbleToCreateNewDeliveryBoySuccessfully() throws IOException
 	{
 		//Creating object of LoginPage
@@ -52,7 +52,7 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		boolean isSuccessMessageDislayed=manageDeliveryBoyPage.verifyDeliveryBoyCreatedSuccessfullyMessageIsDisplayed();
 		Assert.assertTrue(isSuccessMessageDislayed,"New Delivery Boy is not created successfully");	
 	}
-	@Test
+	@Test(description="User is trying to search an already created delivery boy")
 	public void verifyUserIsAbleToSearchDeliveryBoySuccessfully() throws IOException, InterruptedException
 	{
 		//Creating object of LoginPage

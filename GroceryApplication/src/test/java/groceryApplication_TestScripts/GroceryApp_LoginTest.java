@@ -11,7 +11,7 @@ import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
 
 public class GroceryApp_LoginTest extends GroceryApp_Base
 {
-	@Test
+	@Test(priority=1, description="User is trying to login with valid username and password")
 	public void verifyUserLoginWithValidCredentials() throws IOException
 	{
 		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
@@ -26,7 +26,7 @@ public class GroceryApp_LoginTest extends GroceryApp_Base
 		Assert.assertTrue(dashboardIsDisplayed,"User is unable to login with valid credentials");
 	}
 	
-	@Test
+	@Test(priority=2,description="User is trying to login with invalid username and password")
 	public void verifyUserLoginWithInvalidCredentials() throws IOException
 	{
 		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
@@ -42,7 +42,7 @@ public class GroceryApp_LoginTest extends GroceryApp_Base
 		Assert.assertEquals(actualResult, expectedResult,"User is able to login with invalid credentials");
 	}
 	
-	@Test
+	@Test(priority=3,description="User is trying to login with invalid username and valid password")
 	public void verifyUserLoginWithInvalidUsernameAndValidPassword() throws IOException
 	{
 		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
@@ -59,7 +59,7 @@ public class GroceryApp_LoginTest extends GroceryApp_Base
 	}
 	
 	
-	@Test
+	@Test(priority=4,description="User is trying to login with valid username and invalid password")
 	public void verifyUserLoginWithValidUsernameAndInvalidPassword() throws IOException
 	{
 		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);

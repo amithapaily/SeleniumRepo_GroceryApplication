@@ -49,26 +49,28 @@ public class GroceryApp_Listeners implements ITestListener
 
 			try {
 
-				driver = (WebDriver) result.getTestClass().getRealClass().getDeclaredField("driver")
-						.get(result.getInstance());
-			} catch (IllegalArgumentException e) {
+				driver = (WebDriver) result.getTestClass().getRealClass().getDeclaredField("driver").get(result.getInstance());
+				} 
+			catch (IllegalArgumentException e) {
+
+				e.printStackTrace();// printStackTrace() method is used to print the exceptions into our report.
+				} 
+			catch (IllegalAccessException e) {
 
 				e.printStackTrace();
-			} catch (IllegalAccessException e) {
+				} 
+			catch (NoSuchFieldException e) {
 
 				e.printStackTrace();
-			} catch (NoSuchFieldException e) {
+				} 
+			catch (SecurityException e) {
 
 				e.printStackTrace();
-			} catch (SecurityException e) {
-
-				e.printStackTrace();
-			}
-
-			try {
-				driver = (WebDriver) result.getTestClass().getRealClass().getDeclaredField("driver")
-						.get(result.getInstance());
-			} catch (Exception e) {
+				}
+		try {
+				driver = (WebDriver) result.getTestClass().getRealClass().getDeclaredField("driver").get(result.getInstance());
+			} 
+		catch (Exception e) {
 			}
 		}
 
@@ -78,7 +80,6 @@ public class GroceryApp_Listeners implements ITestListener
 			ITestListener.super.onTestSkipped(result);
 			extentTest.get().log(Status.SKIP, "Test Skipped");
 			String testMethodName = result.getMethod().getMethodName();
-
 		}
 
 		public void onTestFailedButWithinSuccessPercentage(ITestResult result)
@@ -93,15 +94,16 @@ public class GroceryApp_Listeners implements ITestListener
 			ITestListener.super.onTestFailedWithTimeout(result);
 		}
 
-		public void onStart(ITestContext context) 
+		public void onStart(ITestContext context)// invokes when our test starts and creates a test case in the extent report with the name of the test method which is currently executing.
 		{
 
 			ITestListener.super.onStart(context);
 		}
 
-		public void onFinish(ITestContext context) 
+		public void onFinish(ITestContext context)// invokes when all the test cases are executed and flushes the extent report to write the test cases in the report.
 		{
 
 			ITestListener.super.onFinish(context);
+			extent.flush();// flush() method is used to log all the fetched datas correctly in the extent report. 
 		}
 }

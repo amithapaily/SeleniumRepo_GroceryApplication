@@ -12,7 +12,7 @@ import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
 
 public class GroceryApp_HomeTest extends GroceryApp_Base
 {
-	@Test
+	@Test(description="User is trying to logout of the application")
 	public void verifyUserIsAbleToLogOutSucessfully() throws IOException
 	{
 		//Creating object of LoginPage and HomePage
