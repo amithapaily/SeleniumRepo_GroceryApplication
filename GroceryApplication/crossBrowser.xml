@@ -1,24 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
+<suite name="CrossBrowser">
 	<listeners>
 		<listener
 			class-name="groceryApplication_ReportGeneration.GroceryApp_Listeners"></listener>
 	</listeners>
-	<parameter name="browsers" value="chrome"></parameter>
-	<test thread-count="5" name="Test">
+
+	<test thread-count="5" name="ChromeTest">
+		<parameter name="browsers" value="chrome"></parameter>
 		<classes>
 			<class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
-			<!--<methods>
+				<methods>
 					<include name="verifyUserLoginWithValidCredentials"></include>
-					<include name="verifyUserLoginWithInvalidCredentials"></include>
+<!--				<include name="verifyUserLoginWithInvalidCredentials"></include>
 					<include name="verifyUserLoginWithInvalidUsernameAndValidPassword"></include>
 					<include name="verifyUserLoginWithValidUsernameAndInvalidPassword"></include>
-					<exclude name="verifyUserLoginWithInvalidUsernameAndValidPassword"></exclude> 
-				</methods>     -->
+					<exclude name="verifyUserLoginWithInvalidUsernameAndValidPassword"></exclude> -->
+				</methods>
 			</class>
 		</classes>
 	</test> <!--
 	Test -->
+	<test thread-count="5" name="SafariTest">
+		<parameter name="browsers" value="Safari"></parameter>
+		<classes>
+			<class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
+				<methods>
+<!-- 				<include name="verifyUserLoginWithValidCredentials"></include> -->
+					<include name="verifyUserLoginWithInvalidCredentials"></include>
+<!-- 				<include name="verifyUserLoginWithInvalidUsernameAndValidPassword"></include>
+					<include name="verifyUserLoginWithValidUsernameAndInvalidPassword"></include>
+					<exclude name="verifyUserLoginWithInvalidUsernameAndValidPassword"></exclude> -->
+				</methods>
+			</class>
+		</classes>
+	</test>
 </suite> <!--
 Suite -->
