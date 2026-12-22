@@ -42,7 +42,7 @@ public class GroceryApp_LoginTest extends GroceryApp_Base
 		Assert.assertEquals(actualResult, expectedResult,"User is able to login with invalid credentials");
 	}
 	
-	@Test(priority=3,description="User is trying to login with invalid username and valid password")
+	@Test(priority=3,description="User is trying to login with invalid username and valid password",groups= {"smoke"})
 	public void verifyUserLoginWithInvalidUsernameAndValidPassword() throws IOException
 	{
 		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);
@@ -59,7 +59,7 @@ public class GroceryApp_LoginTest extends GroceryApp_Base
 	}
 	
 	
-	@Test(priority=4,description="User is trying to login with valid username and invalid password")
+	@Test(priority=4,description="User is trying to login with valid username and invalid password",groups= {"smoke"})
 	public void verifyUserLoginWithValidUsernameAndInvalidPassword() throws IOException
 	{
 		GroceryApp_LoginPage loginPage=new GroceryApp_LoginPage(driver);

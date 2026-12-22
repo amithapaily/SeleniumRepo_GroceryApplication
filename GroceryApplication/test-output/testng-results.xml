@@ -1,138 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
+<testng-results ignored="0" total="9" passed="3" failed="6" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-19T22:14:54 EST" name="Suite" finished-at="2026-12-19T22:16:08 EST" duration-ms="73894">
+  <suite started-at="2026-12-20T21:20:50 EST" name="Suite" finished-at="2026-12-20T21:23:19 EST" duration-ms="148825">
     <groups>
+      <group name="smoke">
+        <method signature="GroceryApp_LoginTest.verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" name="verifyUserLoginWithInvalidUsernameAndValidPassword" class="groceryApplication_TestScripts.GroceryApp_LoginTest"/>
+        <method signature="GroceryApp_LoginTest.verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" name="verifyUserLoginWithValidUsernameAndInvalidPassword" class="groceryApplication_TestScripts.GroceryApp_LoginTest"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-12-19T22:14:54 EST" name="Test" finished-at="2026-12-19T22:16:08 EST" duration-ms="73894">
+    <test started-at="2026-12-20T21:20:50 EST" name="Test" finished-at="2026-12-20T21:23:19 EST" duration-ms="148825">
       <class name="groceryApplication_TestScripts.GroceryApp_HomeTest">
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b]" started-at="2026-12-19T22:15:20 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:24 EST" duration-ms="4637" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserIsAbleToLogOutSucessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b]" started-at="2026-12-19T22:15:24 EST" name="verifyUserIsAbleToLogOutSucessfully" description="User is trying to logout of the application" finished-at="2026-12-19T22:15:27 EST" duration-ms="2715" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserIsAbleToLogOutSucessfully -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b]" started-at="2026-12-19T22:15:27 EST" name="closeBrowser" finished-at="2026-12-19T22:15:27 EST" duration-ms="109" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@7fd50002]" started-at="2026-12-20T21:21:54 EST" name="initializeBrowser" finished-at="2026-12-20T21:21:58 EST" duration-ms="3845" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserIsAbleToLogOutSucessfully status=SUCCESS method=GroceryApp_HomeTest.verifyUserIsAbleToLogOutSucessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@304bb45b] output={null}]]]>
+                <![CDATA[safari]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- closeBrowser -->
-      </class> <!-- groceryApplication_TestScripts.GroceryApp_HomeTest -->
-      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:14:54 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:01 EST" duration-ms="7575" status="PASS">
-          <reporter-output>
-          </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:01 EST" name="verifyUserLoginWithValidCredentials" description="User is trying to login with valid username and password" finished-at="2026-12-19T22:15:04 EST" duration-ms="2294" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserLoginWithValidCredentials -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:04 EST" name="closeBrowser" finished-at="2026-12-19T22:15:04 EST" duration-ms="143" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithValidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:04 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:08 EST" duration-ms="4423" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:08 EST" name="verifyUserLoginWithInvalidCredentials" description="User is trying to login with invalid username and password" finished-at="2026-12-19T22:15:09 EST" duration-ms="690" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserLoginWithInvalidCredentials -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:09 EST" name="closeBrowser" finished-at="2026-12-19T22:15:09 EST" duration-ms="115" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithInvalidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:09 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:13 EST" duration-ms="4384" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:13 EST" name="verifyUserLoginWithInvalidUsernameAndValidPassword" description="User is trying to login with invalid username and valid password" finished-at="2026-12-19T22:15:14 EST" duration-ms="732" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserLoginWithInvalidUsernameAndValidPassword -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:14 EST" name="closeBrowser" finished-at="2026-12-19T22:15:14 EST" duration-ms="117" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithInvalidUsernameAndValidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:14 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:19 EST" duration-ms="4469" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:19 EST" name="verifyUserLoginWithValidUsernameAndInvalidPassword" description="User is trying to login with valid username and invalid password" finished-at="2026-12-19T22:15:19 EST" duration-ms="731" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserLoginWithValidUsernameAndInvalidPassword -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244]" started-at="2026-12-19T22:15:19 EST" name="closeBrowser" finished-at="2026-12-19T22:15:20 EST" duration-ms="113" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithValidUsernameAndInvalidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@1caa0244] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- closeBrowser -->
-      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
-      <class name="groceryApplication_TestScripts.GroceryApp_AdminUsersTest">
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:27 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:31 EST" duration-ms="4329" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserIsAbleToCreateNewAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:31 EST" name="verifyUserIsAbleToCreateNewAdminUserSuccessfully" description="User is trying to create a new admin user" finished-at="2026-12-19T22:15:34 EST" duration-ms="2308" status="FAIL">
+        <test-method signature="verifyUserIsAbleToLogOutSucessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@7fd50002]" started-at="2026-12-20T21:21:58 EST" name="verifyUserIsAbleToLogOutSucessfully" description="User is trying to logout of the application" finished-at="2026-12-20T21:21:59 EST" duration-ms="328" status="FAIL">
           <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'alert-success')]"}
-  (Session info: chrome=159.0.8154.108)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.27.0', revision: 'd6e718d134'
 System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [44e27f2a4bd8112b7a5ceece8c071851, findElement {value=//div[contains(@class,'alert-success')], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: /var/folders/gc/sph28y1x1cj...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65220}, goog:processID: 85059, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65220/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 44e27f2a4bd8112b7a5ceece8c071851]]>
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [2B7D1BCE-4D68-4E9A-A1A6-63BE92AEA7D4, findElement {value=//li[@class='nav-item dropdown'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 2B7D1BCE-4D68-4E9A-A1A6-63BE92AEA7D4]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(@class,'alert-success')]"}
-  (Session info: chrome=159.0.8154.108)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[org.openqa.selenium.NoSuchElementException: For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.27.0', revision: 'd6e718d134'
 System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [44e27f2a4bd8112b7a5ceece8c071851, findElement {value=//div[contains(@class,'alert-success')], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: /var/folders/gc/sph28y1x1cj...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65220}, goog:processID: 85059, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65220/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Macintosh; Int..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 44e27f2a4bd8112b7a5ceece8c071851
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [2B7D1BCE-4D68-4E9A-A1A6-63BE92AEA7D4, findElement {value=//li[@class='nav-item dropdown'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 2B7D1BCE-4D68-4E9A-A1A6-63BE92AEA7D4
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
 at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -151,9 +59,283 @@ at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:3
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
 at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
 at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at com.sun.proxy.$Proxy14.isDisplayed(Unknown Source)
-at groceryApplication_Pages.GroceryApp_AdminUsersPage.verifyUserCreatedSuccessfullyMessageIsDisplayed(GroceryApp_AdminUsersPage.java:60)
-at groceryApplication_TestScripts.GroceryApp_AdminUsersTest.verifyUserIsAbleToCreateNewAdminUserSuccessfully(GroceryApp_AdminUsersTest.java:51)
+at com.sun.proxy.$Proxy15.click(Unknown Source)
+at groceryApplication_Pages.GroceryApp_HomePage.clickAdminIcon(GroceryApp_HomePage.java:20)
+at groceryApplication_TestScripts.GroceryApp_HomeTest.verifyUserIsAbleToLogOutSucessfully(GroceryApp_HomeTest.java:32)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1510)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToLogOutSucessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@7fd50002]" started-at="2026-12-20T21:21:59 EST" name="closeBrowser" finished-at="2026-12-20T21:22:10 EST" duration-ms="11373" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToLogOutSucessfully status=FAILURE method=GroceryApp_HomeTest.verifyUserIsAbleToLogOutSucessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_HomeTest@7fd50002] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_HomeTest -->
+      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:20:50 EST" name="initializeBrowser" finished-at="2026-12-20T21:20:55 EST" duration-ms="4911" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:20:55 EST" name="verifyUserLoginWithValidCredentials" description="User is trying to login with valid username and password" finished-at="2026-12-20T21:20:56 EST" duration-ms="1108" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [F2CC57DA-EC43-4BB3-A615-2E35D30A33F9, findElement {value=Dashboard, using=link text}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: F2CC57DA-EC43-4BB3-A615-2E35D30A33F9]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [F2CC57DA-EC43-4BB3-A615-2E35D30A33F9, findElement {value=Dashboard, using=link text}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: F2CC57DA-EC43-4BB3-A615-2E35D30A33F9
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy15.isDisplayed(Unknown Source)
+at groceryApplication_Pages.GroceryApp_LoginPage.verifyDashboardIsDisplayed(GroceryApp_LoginPage.java:41)
+at groceryApplication_TestScripts.GroceryApp_LoginTest.verifyUserLoginWithValidCredentials(GroceryApp_LoginTest.java:25)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1510)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithValidCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:20:56 EST" name="closeBrowser" finished-at="2026-12-20T21:21:08 EST" duration-ms="11504" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithValidCredentials status=FAILURE method=GroceryApp_LoginTest.verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:08 EST" name="initializeBrowser" finished-at="2026-12-20T21:21:11 EST" duration-ms="3555" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:11 EST" name="verifyUserLoginWithInvalidCredentials" description="User is trying to login with invalid username and password" finished-at="2026-12-20T21:21:12 EST" duration-ms="370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:12 EST" name="closeBrowser" finished-at="2026-12-20T21:21:22 EST" duration-ms="10223" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithInvalidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:22 EST" name="initializeBrowser" finished-at="2026-12-20T21:21:25 EST" duration-ms="3401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:25 EST" name="verifyUserLoginWithInvalidUsernameAndValidPassword" description="User is trying to login with invalid username and valid password" finished-at="2026-12-20T21:21:26 EST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithInvalidUsernameAndValidPassword -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:26 EST" name="closeBrowser" finished-at="2026-12-20T21:21:36 EST" duration-ms="10224" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithInvalidUsernameAndValidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:3, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:36 EST" name="initializeBrowser" finished-at="2026-12-20T21:21:44 EST" duration-ms="7836" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:44 EST" name="verifyUserLoginWithValidUsernameAndInvalidPassword" description="User is trying to login with valid username and invalid password" finished-at="2026-12-20T21:21:44 EST" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithValidUsernameAndInvalidPassword -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43]" started-at="2026-12-20T21:21:44 EST" name="closeBrowser" finished-at="2026-12-20T21:21:54 EST" duration-ms="10225" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserLoginWithValidUsernameAndInvalidPassword status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:4, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@7e057f43] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
+      <class name="groceryApplication_TestScripts.GroceryApp_AdminUsersTest">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92]" started-at="2026-12-20T21:22:10 EST" name="initializeBrowser" finished-at="2026-12-20T21:22:14 EST" duration-ms="3652" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserIsAbleToCreateNewAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92]" started-at="2026-12-20T21:22:14 EST" name="verifyUserIsAbleToCreateNewAdminUserSuccessfully" description="User is trying to create a new admin user" finished-at="2026-12-20T21:22:17 EST" duration-ms="3882" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [75363D07-F5FD-430F-B359-8DA6BF31F058, findElement {value=(//a[contains(text(),'More info')])[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 75363D07-F5FD-430F-B359-8DA6BF31F058]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [75363D07-F5FD-430F-B359-8DA6BF31F058, findElement {value=(//a[contains(text(),'More info')])[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 75363D07-F5FD-430F-B359-8DA6BF31F058
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy15.click(Unknown Source)
+at groceryApplication_Pages.GroceryApp_AdminUsersPage.clickAdminUsersLink(GroceryApp_AdminUsersPage.java:22)
+at groceryApplication_TestScripts.GroceryApp_AdminUsersTest.verifyUserIsAbleToCreateNewAdminUserSuccessfully(GroceryApp_AdminUsersTest.java:45)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -188,30 +370,107 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUserIsAbleToCreateNewAdminUserSuccessfully -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:34 EST" name="closeBrowser" finished-at="2026-12-19T22:15:35 EST" duration-ms="1790" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92]" started-at="2026-12-20T21:22:17 EST" name="closeBrowser" finished-at="2026-12-20T21:22:31 EST" duration-ms="13894" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserIsAbleToCreateNewAdminUserSuccessfully status=FAILURE method=GroceryApp_AdminUsersTest.verifyUserIsAbleToCreateNewAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036] output={null}]]]>
+                <![CDATA[[TestResult name=verifyUserIsAbleToCreateNewAdminUserSuccessfully status=FAILURE method=GroceryApp_AdminUsersTest.verifyUserIsAbleToCreateNewAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:35 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:40 EST" duration-ms="4371" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserIsAbleToSearchAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:40 EST" name="verifyUserIsAbleToSearchAdminUserSuccessfully" description="User is trying to search an already created admin user" finished-at="2026-12-19T22:15:47 EST" duration-ms="6983" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserIsAbleToSearchAdminUserSuccessfully -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036]" started-at="2026-12-19T22:15:47 EST" name="closeBrowser" finished-at="2026-12-19T22:15:47 EST" duration-ms="123" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92]" started-at="2026-12-20T21:22:31 EST" name="initializeBrowser" finished-at="2026-12-20T21:22:35 EST" duration-ms="3909" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserIsAbleToSearchAdminUserSuccessfully status=SUCCESS method=GroceryApp_AdminUsersTest.verifyUserIsAbleToSearchAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@723ca036] output={null}]]]>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserIsAbleToSearchAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92]" started-at="2026-12-20T21:22:35 EST" name="verifyUserIsAbleToSearchAdminUserSuccessfully" description="User is trying to search an already created admin user" finished-at="2026-12-20T21:22:36 EST" duration-ms="356" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [95D0F074-3CA2-46B9-ABB7-AAC871F9F43C, findElement {value=(//a[contains(text(),'More info')])[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 95D0F074-3CA2-46B9-ABB7-AAC871F9F43C]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [95D0F074-3CA2-46B9-ABB7-AAC871F9F43C, findElement {value=(//a[contains(text(),'More info')])[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 95D0F074-3CA2-46B9-ABB7-AAC871F9F43C
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy15.click(Unknown Source)
+at groceryApplication_Pages.GroceryApp_AdminUsersPage.clickAdminUsersLink(GroceryApp_AdminUsersPage.java:22)
+at groceryApplication_TestScripts.GroceryApp_AdminUsersTest.verifyUserIsAbleToSearchAdminUserSuccessfully(GroceryApp_AdminUsersTest.java:78)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1510)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToSearchAdminUserSuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92]" started-at="2026-12-20T21:22:36 EST" name="closeBrowser" finished-at="2026-12-20T21:22:47 EST" duration-ms="11363" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToSearchAdminUserSuccessfully status=FAILURE method=GroceryApp_AdminUsersTest.verifyUserIsAbleToSearchAdminUserSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_AdminUsersTest@533bda92] output={null}]]]>
               </value>
             </param>
           </params>
@@ -220,38 +479,192 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
         </test-method> <!-- closeBrowser -->
       </class> <!-- groceryApplication_TestScripts.GroceryApp_AdminUsersTest -->
       <class name="groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest">
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:47 EST" name="initializeBrowser" finished-at="2026-12-19T22:15:51 EST" duration-ms="4282" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserIsAbleToCreateNewDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:51 EST" name="verifyUserIsAbleToCreateNewDeliveryBoySuccessfully" description="User is trying to create a new delivery boy" finished-at="2026-12-19T22:15:55 EST" duration-ms="4102" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserIsAbleToCreateNewDeliveryBoySuccessfully -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:55 EST" name="closeBrowser" finished-at="2026-12-19T22:15:55 EST" duration-ms="120" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b]" started-at="2026-12-20T21:22:47 EST" name="initializeBrowser" finished-at="2026-12-20T21:22:52 EST" duration-ms="5351" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserIsAbleToCreateNewDeliveryBoySuccessfully status=SUCCESS method=GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToCreateNewDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63] output={null}]]]>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserIsAbleToCreateNewDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b]" started-at="2026-12-20T21:22:52 EST" name="verifyUserIsAbleToCreateNewDeliveryBoySuccessfully" description="User is trying to create a new delivery boy" finished-at="2026-12-20T21:22:53 EST" duration-ms="465" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [7AEDF75C-1D83-4E05-91B9-943A81DC36F7, findElement {value=(//a[contains(text(),'More info')])[8], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 7AEDF75C-1D83-4E05-91B9-943A81DC36F7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [7AEDF75C-1D83-4E05-91B9-943A81DC36F7, findElement {value=(//a[contains(text(),'More info')])[8], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 7AEDF75C-1D83-4E05-91B9-943A81DC36F7
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy15.click(Unknown Source)
+at groceryApplication_Pages.GroceryApp_ManageDeliveryBoyPage.clickManageDeliveryBoyLink(GroceryApp_ManageDeliveryBoyPage.java:20)
+at groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToCreateNewDeliveryBoySuccessfully(GroceryApp_ManageDeliveryBoyTest.java:43)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1510)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToCreateNewDeliveryBoySuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b]" started-at="2026-12-20T21:22:53 EST" name="closeBrowser" finished-at="2026-12-20T21:23:04 EST" duration-ms="11344" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToCreateNewDeliveryBoySuccessfully status=FAILURE method=GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToCreateNewDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:15:55 EST" name="initializeBrowser" finished-at="2026-12-19T22:16:00 EST" duration-ms="4300" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserIsAbleToSearchDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:16:00 EST" name="verifyUserIsAbleToSearchDeliveryBoySuccessfully" description="User is trying to search an already created delivery boy" finished-at="2026-12-19T22:16:07 EST" duration-ms="7745" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyUserIsAbleToSearchDeliveryBoySuccessfully -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63]" started-at="2026-12-19T22:16:07 EST" name="closeBrowser" finished-at="2026-12-19T22:16:08 EST" duration-ms="133" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b]" started-at="2026-12-20T21:23:04 EST" name="initializeBrowser" finished-at="2026-12-20T21:23:08 EST" duration-ms="3370" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserIsAbleToSearchDeliveryBoySuccessfully status=SUCCESS method=GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToSearchDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@25be7b63] output={null}]]]>
+                <![CDATA[safari]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserIsAbleToSearchDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b]" started-at="2026-12-20T21:23:08 EST" name="verifyUserIsAbleToSearchDeliveryBoySuccessfully" description="User is trying to search an already created delivery boy" finished-at="2026-12-20T21:23:08 EST" duration-ms="381" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [55478846-1DA2-4C32-A33A-87CDEE720A71, findElement {value=(//a[contains(text(),'More info')])[8], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 55478846-1DA2-4C32-A33A-87CDEE720A71]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '26.6.2', java.version: '14.0.1'
+Driver info: org.openqa.selenium.safari.SafariDriver
+Command: [55478846-1DA2-4C32-A33A-87CDEE720A71, findElement {value=(//a[contains(text(),'More info')])[8], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: Safari, browserVersion: 26.6.2, platformName: mac, safari:automaticInspection: false, safari:automaticProfiling: false, safari:diagnose: false, safari:experimentalWebSocketUrl: false, safari:platformBuildVersion: 25G83, safari:platformVersion: 26.6.2, safari:useSimulator: false, setWindowRect: true, strictFileInteractability: false, webkit:WebRTC: {DisableICECandidateFiltering: false, DisableInsecureMediaCapture: false}, webkit:alwaysAllowAutoplay: false}
+Session ID: 55478846-1DA2-4C32-A33A-87CDEE720A71
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy15.click(Unknown Source)
+at groceryApplication_Pages.GroceryApp_ManageDeliveryBoyPage.clickManageDeliveryBoyLink(GroceryApp_ManageDeliveryBoyPage.java:20)
+at groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToSearchDeliveryBoySuccessfully(GroceryApp_ManageDeliveryBoyTest.java:79)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1510)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserIsAbleToSearchDeliveryBoySuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b]" started-at="2026-12-20T21:23:08 EST" name="closeBrowser" finished-at="2026-12-20T21:23:19 EST" duration-ms="11198" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserIsAbleToSearchDeliveryBoySuccessfully status=FAILURE method=GroceryApp_ManageDeliveryBoyTest.verifyUserIsAbleToSearchDeliveryBoySuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest@304bb45b] output={null}]]]>
               </value>
             </param>
           </params>

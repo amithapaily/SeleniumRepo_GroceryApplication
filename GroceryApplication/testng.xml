@@ -2,12 +2,14 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Suite">
 	<listeners>
-		<listener class-name="groceryApplication_ReportGeneration.GroceryApp_Listeners"></listener>
+		<listener
+			class-name="groceryApplication_ReportGeneration.GroceryApp_Listeners"></listener>
 	</listeners>
+	<parameter name="browsers" value="chrome"></parameter>
 	<test thread-count="5" name="Test">
 		<classes>
 			<class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
-<!--			<methods>
+			<!--<methods>
 					<include name="verifyUserLoginWithValidCredentials"></include>
 					<include name="verifyUserLoginWithInvalidCredentials"></include>
 					<include name="verifyUserLoginWithInvalidUsernameAndValidPassword"></include>
@@ -15,9 +17,6 @@
 					<exclude name="verifyUserLoginWithInvalidUsernameAndValidPassword"></exclude> 
 				</methods>     -->
 			</class>
-			<class name="groceryApplication_TestScripts.GroceryApp_HomeTest"></class>
-			<class name="groceryApplication_TestScripts.GroceryApp_AdminUsersTest"></class>
-			<class name="groceryApplication_TestScripts.GroceryApp_ManageDeliveryBoyTest"></class>
 		</classes>
 	</test> <!--
 	Test -->
