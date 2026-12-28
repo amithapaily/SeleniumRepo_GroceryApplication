@@ -6,7 +6,9 @@ import java.io.IOException;
 import org.testng.Assert;
 
 import groceryApplication_Base.GroceryApp_Base;
+import groceryApplication_Constant.GroceryApp_Constant;
 import groceryApplication_Pages.GroceryApp_AdminUsersPage;
+import groceryApplication_Pages.GroceryApp_HomePage;
 import groceryApplication_Pages.GroceryApp_LoginPage;
 import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
 import groceryApplication_Utilities.GroceryApp_RandomDataUtilities;
@@ -28,6 +30,10 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		loginPage.enterPassword(passwordValue);
 		loginPage.clickLoginButton();
 		
+		//Creating object of HomePage
+		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homepage.clickAdminUsersLink();
+		
 		//Creating object of AdminUsersPage
 		GroceryApp_AdminUsersPage adminUsersPage=new GroceryApp_AdminUsersPage(driver);
 		
@@ -42,14 +48,13 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		String newAdminPassword=randomDataUtilities.generateRandomPassword();
 		
 		//Performing operation to create new admin user
-		adminUsersPage.clickAdminUsersLink();
 		adminUsersPage.clickNewButton();
 		adminUsersPage.enterNewUsername(newAdminUsername);
 		adminUsersPage.enterNewPassword(newAdminPassword);
 		adminUsersPage.selectUserType(newAdminUserType);
 		adminUsersPage.clickSaveButton();
 		boolean isSuccessMessageDislayed=adminUsersPage.verifyUserCreatedSuccessfullyMessageIsDisplayed();
-		Assert.assertTrue(isSuccessMessageDislayed,"New Admin User is not created successfully");
+		Assert.assertTrue(isSuccessMessageDislayed,GroceryApp_Constant.NEW_ADMIN_USER_CREATION_ERROR);
 	}
 	
 	@Test(description="User is trying to search an already created admin user")
@@ -67,6 +72,10 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		loginPage.enterPassword(passwordValue);
 		loginPage.clickLoginButton();
 		
+		//Creating object of HomePage
+		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homepage.clickAdminUsersLink();
+		
 		//Creating object of AdminUsersPage
 		GroceryApp_AdminUsersPage adminUsersPage=new GroceryApp_AdminUsersPage(driver);
 		
@@ -75,13 +84,12 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		String searchUserType=GroceryApp_ExcelUtilities.readStringData(4,1,"AdminUsersData");
 		
 		//performing operation to search admin user
-		adminUsersPage.clickAdminUsersLink();
 		adminUsersPage.clickSearchButton();
 		adminUsersPage.enterSearchUsername(searchUsername);
 		adminUsersPage.selectSearchUserType(searchUserType);
 		adminUsersPage.clickSearchSubmitButton();
 		Thread.sleep(5000);
 		String actualUsername=adminUsersPage.getSearchedUsernameFromFirstRow();
-		Assert.assertEquals(actualUsername, searchUsername,"Searched Admin User is not displayed in the first row of the table");		
+		Assert.assertEquals(actualUsername, searchUsername,GroceryApp_Constant.SEARCH_ADMIN_USER_ERROR);		
 	}
 }

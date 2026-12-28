@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-22T15:33:55 EST" name="CrossBrowser" finished-at="2026-12-22T15:34:28 EST" duration-ms="32380">
+  <suite started-at="2026-12-28T14:17:50 EST" name="Suite" finished-at="2026-12-28T14:18:08 EST" duration-ms="18717">
     <groups>
     </groups>
-    <test started-at="2026-12-22T15:33:55 EST" name="ChromeTest" finished-at="2026-12-22T15:34:13 EST" duration-ms="17374">
-      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
-        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@5b247367]" started-at="2026-12-22T15:33:55 EST" name="initializeBrowser" finished-at="2026-12-22T15:34:10 EST" duration-ms="14663" status="PASS">
+    <test started-at="2026-12-28T14:17:50 EST" name="Test" finished-at="2026-12-28T14:18:08 EST" duration-ms="18717">
+      <class name="groceryApplication_TestScripts.GroceryApp_ManagePagesTest">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:50 EST" name="initializeBrowser" finished-at="2026-12-28T14:17:54 EST" duration-ms="4739" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,52 +18,48 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@5b247367]" started-at="2026-12-22T15:34:10 EST" name="verifyUserLoginWithValidCredentials" description="User is trying to login with valid username and password" finished-at="2026-12-22T15:34:12 EST" duration-ms="2444" status="PASS">
+        <test-method signature="verifyIfUserIsAbleToCreateNewPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:54 EST" name="verifyIfUserIsAbleToCreateNewPageSuccessfully" finished-at="2026-12-28T14:17:59 EST" duration-ms="5162" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyUserLoginWithValidCredentials -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@5b247367]" started-at="2026-12-22T15:34:13 EST" name="closeBrowser" finished-at="2026-12-22T15:34:13 EST" duration-ms="206" status="PASS">
+        </test-method> <!-- verifyIfUserIsAbleToCreateNewPageSuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:59 EST" name="closeBrowser" finished-at="2026-12-28T14:17:59 EST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithValidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithValidCredentials()[pri:1, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@5b247367] output={null}]]]>
+                <![CDATA[[TestResult name=verifyIfUserIsAbleToCreateNewPageSuccessfully status=SUCCESS method=GroceryApp_ManagePagesTest.verifyIfUserIsAbleToCreateNewPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
-    </test> <!-- ChromeTest -->
-    <test started-at="2026-12-22T15:34:13 EST" name="SafariTest" finished-at="2026-12-22T15:34:28 EST" duration-ms="14665">
-      <class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
-        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@33ecda92]" started-at="2026-12-22T15:34:13 EST" name="initializeBrowser" finished-at="2026-12-22T15:34:17 EST" duration-ms="4081" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:59 EST" name="initializeBrowser" finished-at="2026-12-28T14:18:04 EST" duration-ms="4371" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Safari]]>
+                <![CDATA[chrome]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@33ecda92]" started-at="2026-12-22T15:34:17 EST" name="verifyUserLoginWithInvalidCredentials" description="User is trying to login with invalid username and password" finished-at="2026-12-22T15:34:17 EST" duration-ms="362" status="PASS">
+        <test-method signature="verifyIfUserIsAbleSearchPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:18:04 EST" name="verifyIfUserIsAbleSearchPageSuccessfully" finished-at="2026-12-28T14:18:08 EST" duration-ms="4399" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyUserLoginWithInvalidCredentials -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@33ecda92]" started-at="2026-12-22T15:34:17 EST" name="closeBrowser" finished-at="2026-12-22T15:34:28 EST" duration-ms="10219" status="PASS">
+        </test-method> <!-- verifyIfUserIsAbleSearchPageSuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:18:08 EST" name="closeBrowser" finished-at="2026-12-28T14:18:08 EST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyUserLoginWithInvalidCredentials status=SUCCESS method=GroceryApp_LoginTest.verifyUserLoginWithInvalidCredentials()[pri:2, instance:groceryApplication_TestScripts.GroceryApp_LoginTest@33ecda92] output={null}]]]>
+                <![CDATA[[TestResult name=verifyIfUserIsAbleSearchPageSuccessfully status=SUCCESS method=GroceryApp_ManagePagesTest.verifyIfUserIsAbleSearchPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-      </class> <!-- groceryApplication_TestScripts.GroceryApp_LoginTest -->
-    </test> <!-- SafariTest -->
-  </suite> <!-- CrossBrowser -->
+      </class> <!-- groceryApplication_TestScripts.GroceryApp_ManagePagesTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>

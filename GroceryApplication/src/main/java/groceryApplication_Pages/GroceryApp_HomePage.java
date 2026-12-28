@@ -14,7 +14,8 @@ public WebDriver driver; // global variable for driver
 		this.driver=driver;// to initialize the driver
 		PageFactory.initElements(driver,this);// to initialize the elements of the page
 	}
-	@FindBy(xpath="//li[@class='nav-item dropdown']")WebElement AdminIcon;
+//	@FindBy(xpath="//li[@class='nav-item dropdown']")WebElement AdminIcon;
+	@FindBy(linkText="Admin")WebElement AdminIcon;
 	public void clickAdminIcon()
 	{
 		AdminIcon.click();
@@ -26,4 +27,27 @@ public WebDriver driver; // global variable for driver
 		LogoutButton.click();
 	}
 	
+	@FindBy(xpath="(//a[contains(text(),'More info')])[8]")WebElement ManageDeliveryBoyLink;
+	public void clickManageDeliveryBoyLink()
+	{
+		ManageDeliveryBoyLink.click();
+	}
+	
+	@FindBy(xpath="(//a[contains(text(),'More info')])[4]")WebElement ManageProductsLink;
+	public void clickManageProductsLink()
+	{
+		ManageProductsLink.click();
+	}
+	
+	@FindBy(xpath="(//a[contains(text(),'More info')])[2]")WebElement AdminUsersLink;
+	public void clickAdminUsersLink()
+	{
+		AdminUsersLink.click();
+	}
+	
+	@FindBy(xpath="(//a[contains(text(),'More info')])[1]")WebElement ManagePagesLink;
+	public void clickManagePagesLink()
+	{
+		ManagePagesLink.click();
+	}
 }

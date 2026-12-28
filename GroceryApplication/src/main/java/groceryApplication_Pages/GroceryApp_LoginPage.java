@@ -5,9 +5,12 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
+import groceryApplication_Utilities.GroceryApp_WaitUtilities;
+
 public class GroceryApp_LoginPage 
 {
 	public WebDriver driver; // global variable for driver
+	GroceryApp_WaitUtilities wait=new GroceryApp_WaitUtilities();//creating object reference for WaitUtilities class.
 	
 	public GroceryApp_LoginPage (WebDriver driver)//using constructor to initialize the driver
 	{
@@ -28,6 +31,7 @@ public class GroceryApp_LoginPage
 	@FindBy(xpath="//button[@class='btn btn-dark btn-block']")WebElement loginButton;
 	public void clickLoginButton()
 	{
+		wait.waitUntilElementToBeClickable(driver, loginButton);
 		loginButton.click();
 	}
 	@FindBy(xpath="//b[text()='7rmart supermarket']")WebElement loginPageTitle;

@@ -8,6 +8,8 @@ import org.apache.poi.xssf.usermodel.XSSFRow;
 import org.apache.poi.xssf.usermodel.XSSFSheet;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 
+import groceryApplication_Constant.GroceryApp_Constant;
+
 public class GroceryApp_ExcelUtilities 
 {
 	static FileInputStream f;//used to read the excel file from the given path
@@ -15,7 +17,7 @@ public class GroceryApp_ExcelUtilities
 	static XSSFSheet sh;//used to represent the sheet from the workbook
 
 	public static String readStringData(int row, int col, String sheet) throws IOException {//method to read string data from excel file.
-		f = new FileInputStream("/Users/noelabraham/git/SeleniumRepo_GroceryApplication/GroceryApplication/src/test/resources/GroceryAppTestData.xlsx");//path of the excel file.
+		f = new FileInputStream(GroceryApp_Constant.EXCEL_FILE);//path of the excel file.
 		w = new XSSFWorkbook(f);//load the excel workbook into memory using apache POI.
 		sh = w.getSheet(sheet);//to select sheet named "Sheet1" from workbook.
 		XSSFRow r = sh.getRow(row);//to gets the row based on the row number passed as an argument.
@@ -24,7 +26,7 @@ public class GroceryApp_ExcelUtilities
 	}
 
 	public static String readIntegerData(int row, int col,String sheet) throws IOException {//method to read integer data from excel file
-		f = new FileInputStream("/Users/noelabraham/git/SeleniumRepo_GroceryApplication/GroceryApplication/src/test/resources/GroceryAppTestData.xlsx");//path of the excel file.
+		f = new FileInputStream(GroceryApp_Constant.EXCEL_FILE);//path of the excel file.
 		w = new XSSFWorkbook(f);
 		sh = w.getSheet(sheet);
 		XSSFRow r = sh.getRow(row);

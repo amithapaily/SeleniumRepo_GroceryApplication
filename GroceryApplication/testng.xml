@@ -8,15 +8,35 @@
 	<parameter name="browsers" value="chrome"></parameter>
 	<test thread-count="5" name="Test">
 		<classes>
+			<!--		
 			<class name="groceryApplication_TestScripts.GroceryApp_LoginTest">
-			<!--<methods>
-					<include name="verifyUserLoginWithValidCredentials"></include>
+			<methods>
+				<include name="verifyUserLoginWithValidCredentials"></include> 
 					<include name="verifyUserLoginWithInvalidCredentials"></include>
 					<include name="verifyUserLoginWithInvalidUsernameAndValidPassword"></include>
 					<include name="verifyUserLoginWithValidUsernameAndInvalidPassword"></include>
-					<exclude name="verifyUserLoginWithInvalidUsernameAndValidPassword"></exclude> 
-				</methods>     -->
+					<exclude name="verifyUserLoginWithInvalidUsernameAndValidPassword"></exclude>  
+				</methods>     
 			</class>
+-->
+			<!-- 			<class
+			name="groceryApplication_TestScripts.GroceryApp_ManageProductsTest">
+				<methods>
+					<include name="verifyUserIsAbleToCreateNewProductSuccessfully"></include>
+					<include name="verifyUserIsAbleToSearchProductSuccessfully"></include>
+				</methods>
+			</class>
+-->
+
+			<class
+				name="groceryApplication_TestScripts.GroceryApp_ManagePagesTest">
+				<methods>
+					<include
+						name="verifyIfUserIsAbleToCreateNewPageSuccessfully"></include>
+					<include name="verifyIfUserIsAbleSearchPageSuccessfully"></include>
+				</methods>
+			</class>
+
 		</classes>
 	</test> <!--
 	Test -->

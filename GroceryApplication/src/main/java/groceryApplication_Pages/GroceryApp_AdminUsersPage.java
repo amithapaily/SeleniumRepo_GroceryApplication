@@ -16,12 +16,6 @@ public class GroceryApp_AdminUsersPage
 			PageFactory.initElements(driver,this);// to initialize the elements of the page
 		}
 		
-		@FindBy(xpath="(//a[contains(text(),'More info')])[2]")WebElement AdminUsersLink;
-		public void clickAdminUsersLink()
-		{
-			AdminUsersLink.click();
-		}
-		
 		@FindBy(xpath="//a[contains(text(),'New')]")WebElement NewButton;
 		public void clickNewButton()
 		{

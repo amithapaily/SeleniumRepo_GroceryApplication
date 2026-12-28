@@ -6,6 +6,8 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import groceryApplication_Base.GroceryApp_Base;
+import groceryApplication_Constant.GroceryApp_Constant;
+import groceryApplication_Pages.GroceryApp_HomePage;
 import groceryApplication_Pages.GroceryApp_LoginPage;
 import groceryApplication_Pages.GroceryApp_ManageDeliveryBoyPage;
 import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
@@ -40,7 +42,10 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		String newDeliveryBoyUsername=randomDataUtilities.generateRandomUsername();
 		String newDeliveryBoyPassword=randomDataUtilities.generateRandomPassword();
 		
-		manageDeliveryBoyPage.clickManageDeliveryBoyLink();
+		//creating object of homepage
+		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homepage.clickManageDeliveryBoyLink();
+		
 		manageDeliveryBoyPage.clickNewButton();
 		manageDeliveryBoyPage.enterNewDeliveryBoyName(newDeliveryBoyName);
 		manageDeliveryBoyPage.enterNewDeliveryBoyEmail(newDeliveryBoyEmail);
@@ -50,7 +55,7 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		manageDeliveryBoyPage.enterNewDeliveryBoyPassword(newDeliveryBoyPassword);
 		manageDeliveryBoyPage.clickSaveButton();
 		boolean isSuccessMessageDislayed=manageDeliveryBoyPage.verifyDeliveryBoyCreatedSuccessfullyMessageIsDisplayed();
-		Assert.assertTrue(isSuccessMessageDislayed,"New Delivery Boy is not created successfully");	
+		Assert.assertTrue(isSuccessMessageDislayed,GroceryApp_Constant.NEW_DELIVERY_BOY_CREATION_ERROR);	
 	}
 	@Test(description="User is trying to search an already created delivery boy")
 	public void verifyUserIsAbleToSearchDeliveryBoySuccessfully() throws IOException, InterruptedException
@@ -76,7 +81,10 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		String searchDeliveryBoyPhone=GroceryApp_ExcelUtilities.readStringData(2,1,"ManageDeliveryBoyData");
 //		System.out.println(searchDeliveryBoyPhone);
 		
-		manageDeliveryBoyPage.clickManageDeliveryBoyLink();
+		//creating object of homepage
+		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homepage.clickManageDeliveryBoyLink();
+		
 		manageDeliveryBoyPage.clickSearchButton();
 		manageDeliveryBoyPage.enterSearchDeliveryBoyName(searchDeliveryBoyName);
 		manageDeliveryBoyPage.enterSearchDeliveryBoyEmail(searchDeliveryBoyEmail);
@@ -84,11 +92,11 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		manageDeliveryBoyPage.clickSearchSubmitButton();
 		Thread.sleep(5000);
 		String actualDeliveryBoyName=manageDeliveryBoyPage.getDeliveryBoyNameFromSearchResults();
-		Assert.assertEquals(actualDeliveryBoyName, searchDeliveryBoyName,"Searched Delivery Boy Name is not displayed in the table");
+		Assert.assertEquals(actualDeliveryBoyName, searchDeliveryBoyName,GroceryApp_Constant.SEARCH_DELIVERY_BOY_NAME_ERROR);
 		String actualDeliveryBoyEmail=manageDeliveryBoyPage.getDeliveryBoyEmailFromSearchResults();
-		Assert.assertEquals(actualDeliveryBoyEmail, searchDeliveryBoyEmail,"Searched Delivery Boy Email is not displayed in the table");
+		Assert.assertEquals(actualDeliveryBoyEmail, searchDeliveryBoyEmail,GroceryApp_Constant.SEARCH_DELIVERY_BOY_EMAIL_ERROR);
 		String actualDeliveryBoyPhone=manageDeliveryBoyPage.getDeliveryBoyPhoneFromSearchResults();
-		Assert.assertEquals(actualDeliveryBoyPhone, searchDeliveryBoyPhone,"Searched Delivery Boy Phone is not displayed in the table");
+		Assert.assertEquals(actualDeliveryBoyPhone, searchDeliveryBoyPhone,GroceryApp_Constant.SEARCH_DELIVERY_BOY_PHONE_ERROR);
 	}
 
 }

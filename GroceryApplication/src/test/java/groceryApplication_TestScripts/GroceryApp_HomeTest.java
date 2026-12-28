@@ -6,6 +6,7 @@ import java.io.IOException;
 import org.testng.Assert;
 
 import groceryApplication_Base.GroceryApp_Base;
+import groceryApplication_Constant.GroceryApp_Constant;
 import groceryApplication_Pages.GroceryApp_HomePage;
 import groceryApplication_Pages.GroceryApp_LoginPage;
 import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
@@ -33,6 +34,6 @@ public class GroceryApp_HomeTest extends GroceryApp_Base
 		homePage.clickLogoutButton();
 		String actualResult=loginPage.getLoginPageTitle();
 		String expectedResult="7rmart supermarket";
-		Assert.assertEquals(actualResult, expectedResult,"User is unable to logout successfully");
+		Assert.assertEquals(actualResult, expectedResult,GroceryApp_Constant.LOGOUT_ERROR);
 	}
 }

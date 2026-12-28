@@ -14,11 +14,7 @@ public class GroceryApp_ManageDeliveryBoyPage
 		this.driver=driver;
 		PageFactory.initElements(driver,this);
 	}
-	@FindBy(xpath="(//a[contains(text(),'More info')])[8]")WebElement ManageDeliveryBoyLink;
-	public void clickManageDeliveryBoyLink()
-	{
-		ManageDeliveryBoyLink.click();
-	}
+	
 	@FindBy(xpath="//a[contains(text(),'New')]")WebElement NewButton;
 	public void clickNewButton()
 	{
