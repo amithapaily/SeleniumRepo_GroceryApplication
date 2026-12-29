@@ -19,20 +19,23 @@ public class GroceryApp_LoginPage
 	}
 	
 	@FindBy(name="username")WebElement userName;
-	public void enterUserName(String usernameValue)
+	public GroceryApp_LoginPage enterUserName(String usernameValue)
 	{
 		userName.sendKeys(usernameValue);
+		return this;
 	}
 	@FindBy(name="password")WebElement password;
-	public void enterPassword(String passwordValue)
+	public GroceryApp_LoginPage enterPassword(String passwordValue)
 	{
 		password.sendKeys(passwordValue);
+		return this;
 	}
 	@FindBy(xpath="//button[@class='btn btn-dark btn-block']")WebElement loginButton;
-	public void clickLoginButton()
+	public GroceryApp_HomePage clickLoginButton()
 	{
 		wait.waitUntilElementToBeClickable(driver, loginButton);
 		loginButton.click();
+		return new GroceryApp_HomePage(driver);
 	}
 	@FindBy(xpath="//b[text()='7rmart supermarket']")WebElement loginPageTitle;
 	public String getLoginPageTitle()

@@ -6,9 +6,12 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.Select;
 
+import groceryApplication_Utilities.GroceryApp_PageUtilities;
+
 public class GroceryApp_AdminUsersPage 
 {
 	public WebDriver driver; // global variable for driver
+	GroceryApp_PageUtilities pageUtilities=new GroceryApp_PageUtilities();
 		
 		public GroceryApp_AdminUsersPage(WebDriver driver)//using constructor to initialize the driver
 		{
@@ -37,8 +40,9 @@ public class GroceryApp_AdminUsersPage
 		@FindBy(id="user_type")WebElement UserTypeDropDown;
 		public void selectUserType(String newAdminUserType)
 		{
-			Select selectUserType=new Select(UserTypeDropDown);
-			selectUserType.selectByVisibleText(newAdminUserType);
+			pageUtilities.selectFromDropDownWithVisibleText(UserTypeDropDown, newAdminUserType);
+			//Select selectUserType=new Select(UserTypeDropDown);
+			//selectUserType.selectByVisibleText(newAdminUserType);
 		}
 		
 		@FindBy(name="Create")WebElement SaveButton;
@@ -69,8 +73,9 @@ public class GroceryApp_AdminUsersPage
 		@FindBy(id="ut")WebElement SearchUserTypeDropDown;
 		public void selectSearchUserType(String searchUserType)
 		{
-			Select selectSearchUserType=new Select(SearchUserTypeDropDown);
-			selectSearchUserType.selectByVisibleText(searchUserType);
+			pageUtilities.selectFromDropDownWithVisibleText(SearchUserTypeDropDown, searchUserType);
+			//Select selectSearchUserType=new Select(SearchUserTypeDropDown);
+			//selectSearchUserType.selectByVisibleText(searchUserType);
 		}
 		
 		@FindBy(name="Search")WebElement SearchSubmitButton;

@@ -16,38 +16,44 @@ public WebDriver driver; // global variable for driver
 	}
 //	@FindBy(xpath="//li[@class='nav-item dropdown']")WebElement AdminIcon;
 	@FindBy(linkText="Admin")WebElement AdminIcon;
-	public void clickAdminIcon()
+	public GroceryApp_HomePage clickAdminIcon()
 	{
 		AdminIcon.click();
+		return this;
 	}
 	
 	@FindBy(xpath="//i[@class='ace-icon fa fa-power-off']")WebElement LogoutButton;
-	public void clickLogoutButton()
+	public GroceryApp_LoginPage clickLogoutButton()
 	{
 		LogoutButton.click();
+		return new GroceryApp_LoginPage(driver);
 	}
 	
 	@FindBy(xpath="(//a[contains(text(),'More info')])[8]")WebElement ManageDeliveryBoyLink;
-	public void clickManageDeliveryBoyLink()
+	public GroceryApp_ManageDeliveryBoyPage clickManageDeliveryBoyLink()
 	{
 		ManageDeliveryBoyLink.click();
+		return new GroceryApp_ManageDeliveryBoyPage(driver);
 	}
 	
 	@FindBy(xpath="(//a[contains(text(),'More info')])[4]")WebElement ManageProductsLink;
-	public void clickManageProductsLink()
+	public groceryApp_ManageProductsPage clickManageProductsLink()
 	{
 		ManageProductsLink.click();
+		return new groceryApp_ManageProductsPage(driver);
 	}
 	
 	@FindBy(xpath="(//a[contains(text(),'More info')])[2]")WebElement AdminUsersLink;
-	public void clickAdminUsersLink()
+	public GroceryApp_AdminUsersPage clickAdminUsersLink()
 	{
 		AdminUsersLink.click();
+		return new GroceryApp_AdminUsersPage(driver);
 	}
 	
 	@FindBy(xpath="(//a[contains(text(),'More info')])[1]")WebElement ManagePagesLink;
-	public void clickManagePagesLink()
+	public GroceryApp_ManagePagesPage clickManagePagesLink()
 	{
 		ManagePagesLink.click();
+		return new GroceryApp_ManagePagesPage(driver);
 	}
 }
