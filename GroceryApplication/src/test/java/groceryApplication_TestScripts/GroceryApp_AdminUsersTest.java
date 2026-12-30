@@ -15,6 +15,8 @@ import groceryApplication_Utilities.GroceryApp_RandomDataUtilities;
 
 public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 {
+	GroceryApp_HomePage homePage;
+	
 	@Test(description="User is trying to create a new admin user")
 	public void verifyUserIsAbleToCreateNewAdminUserSuccessfully() throws IOException
 	{
@@ -26,13 +28,12 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
 		
 		//Performing login operation
-		loginPage.enterUserName(userNameValue);
-		loginPage.enterPassword(passwordValue);
-		loginPage.clickLoginButton();
+		loginPage.enterUserName(userNameValue).enterPassword(passwordValue);
+		homePage=loginPage.clickLoginButton();
 		
 		//Creating object of HomePage
-		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
-		homepage.clickAdminUsersLink();
+		//GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homePage.clickAdminUsersLink();
 		
 		//Creating object of AdminUsersPage
 		GroceryApp_AdminUsersPage adminUsersPage=new GroceryApp_AdminUsersPage(driver);
@@ -48,11 +49,7 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		String newAdminPassword=randomDataUtilities.generateRandomPassword();
 		
 		//Performing operation to create new admin user
-		adminUsersPage.clickNewButton();
-		adminUsersPage.enterNewUsername(newAdminUsername);
-		adminUsersPage.enterNewPassword(newAdminPassword);
-		adminUsersPage.selectUserType(newAdminUserType);
-		adminUsersPage.clickSaveButton();
+		adminUsersPage.clickNewButton().enterNewUsername(newAdminUsername).enterNewPassword(newAdminPassword).selectUserType(newAdminUserType).clickSaveButton();
 		boolean isSuccessMessageDislayed=adminUsersPage.verifyUserCreatedSuccessfullyMessageIsDisplayed();
 		Assert.assertTrue(isSuccessMessageDislayed,GroceryApp_Constant.NEW_ADMIN_USER_CREATION_ERROR);
 	}
@@ -68,13 +65,12 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
 		
 		//Performing login operation
-		loginPage.enterUserName(userNameValue);
-		loginPage.enterPassword(passwordValue);
-		loginPage.clickLoginButton();
+		loginPage.enterUserName(userNameValue).enterPassword(passwordValue);
+		homePage=loginPage.clickLoginButton();
 		
 		//Creating object of HomePage
-		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
-		homepage.clickAdminUsersLink();
+		//GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homePage.clickAdminUsersLink();
 		
 		//Creating object of AdminUsersPage
 		GroceryApp_AdminUsersPage adminUsersPage=new GroceryApp_AdminUsersPage(driver);
@@ -84,10 +80,7 @@ public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 		String searchUserType=GroceryApp_ExcelUtilities.readStringData(4,1,"AdminUsersData");
 		
 		//performing operation to search admin user
-		adminUsersPage.clickSearchButton();
-		adminUsersPage.enterSearchUsername(searchUsername);
-		adminUsersPage.selectSearchUserType(searchUserType);
-		adminUsersPage.clickSearchSubmitButton();
+		adminUsersPage.clickSearchButton().enterSearchUsername(searchUsername).selectSearchUserType(searchUserType).clickSearchSubmitButton();
 		Thread.sleep(5000);
 		String actualUsername=adminUsersPage.getSearchedUsernameFromFirstRow();
 		Assert.assertEquals(actualUsername, searchUsername,GroceryApp_Constant.SEARCH_ADMIN_USER_ERROR);		

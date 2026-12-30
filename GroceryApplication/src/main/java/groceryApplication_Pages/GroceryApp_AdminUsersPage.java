@@ -20,29 +20,34 @@ public class GroceryApp_AdminUsersPage
 		}
 		
 		@FindBy(xpath="//a[contains(text(),'New')]")WebElement NewButton;
-		public void clickNewButton()
+		public GroceryApp_AdminUsersPage clickNewButton()
 		{
 			NewButton.click();
+			return this;
 		}
 		
 		@FindBy(id="username")WebElement UserNameTextBox;
-		public void enterNewUsername(String newAdminUsername)
+		public GroceryApp_AdminUsersPage enterNewUsername(String newAdminUsername)
 		{
 			UserNameTextBox.sendKeys(newAdminUsername);
+			return this;
 		}
 		
 		@FindBy(id="password")WebElement PasswordTextBox;
-		public void enterNewPassword(String newAdminPassword)
+		public GroceryApp_AdminUsersPage enterNewPassword(String newAdminPassword)
 		{
 			PasswordTextBox.sendKeys(newAdminPassword);
+			return this;
 		}
 		
 		@FindBy(id="user_type")WebElement UserTypeDropDown;
-		public void selectUserType(String newAdminUserType)
+		public GroceryApp_AdminUsersPage selectUserType(String newAdminUserType)
 		{
+//			GroceryApp_PageUtilities.selectFromDropDownWithVisibleText(UserTypeDropDown, newAdminUserType);
 			pageUtilities.selectFromDropDownWithVisibleText(UserTypeDropDown, newAdminUserType);
 			//Select selectUserType=new Select(UserTypeDropDown);
 			//selectUserType.selectByVisibleText(newAdminUserType);
+			return this;
 		}
 		
 		@FindBy(name="Create")WebElement SaveButton;
@@ -59,29 +64,33 @@ public class GroceryApp_AdminUsersPage
 		}
 		
 		@FindBy(xpath="//a[contains(text(),'Search')]")WebElement SearchButton;
-		public void clickSearchButton()
+		public GroceryApp_AdminUsersPage clickSearchButton()
 		{
 			SearchButton.click();
+			return this;
 		}
 		
 		@FindBy(id="un")WebElement SearchUsernameTextBox;
-		public void enterSearchUsername(String searchUsername)
+		public GroceryApp_AdminUsersPage enterSearchUsername(String searchUsername)
 		{
 			SearchUsernameTextBox.sendKeys(searchUsername);
+			return this;
 		}
 		
 		@FindBy(id="ut")WebElement SearchUserTypeDropDown;
-		public void selectSearchUserType(String searchUserType)
+		public GroceryApp_AdminUsersPage selectSearchUserType(String searchUserType)
 		{
 			pageUtilities.selectFromDropDownWithVisibleText(SearchUserTypeDropDown, searchUserType);
 			//Select selectSearchUserType=new Select(SearchUserTypeDropDown);
 			//selectSearchUserType.selectByVisibleText(searchUserType);
+			return this;
 		}
 		
 		@FindBy(name="Search")WebElement SearchSubmitButton;
-		public void clickSearchSubmitButton()
+		public GroceryApp_AdminUsersPage clickSearchSubmitButton()
 		{
 			SearchSubmitButton.click();
+			return this;
 		}
 		@FindBy(xpath="//table[@class='table table-bordered table-hover table-sm']/tbody/tr[1]/td[1]")WebElement FirstRowUsername;
 		public String getSearchedUsernameFromFirstRow()
