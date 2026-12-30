@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-28T14:17:50 EST" name="Suite" finished-at="2026-12-28T14:18:08 EST" duration-ms="18717">
+  <suite started-at="2026-12-29T23:57:49 EST" name="Suite" finished-at="2026-12-29T23:58:09 EST" duration-ms="19536">
     <groups>
     </groups>
-    <test started-at="2026-12-28T14:17:50 EST" name="Test" finished-at="2026-12-28T14:18:08 EST" duration-ms="18717">
+    <test started-at="2026-12-29T23:57:49 EST" name="Test" finished-at="2026-12-29T23:58:09 EST" duration-ms="19536">
       <class name="groceryApplication_TestScripts.GroceryApp_ManagePagesTest">
-        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:50 EST" name="initializeBrowser" finished-at="2026-12-28T14:17:54 EST" duration-ms="4739" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f]" started-at="2026-12-29T23:57:49 EST" name="initializeBrowser" finished-at="2026-12-29T23:57:54 EST" duration-ms="5179" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,22 +18,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyIfUserIsAbleToCreateNewPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:54 EST" name="verifyIfUserIsAbleToCreateNewPageSuccessfully" finished-at="2026-12-28T14:17:59 EST" duration-ms="5162" status="PASS">
+        <test-method signature="verifyIfUserIsAbleSearchPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f]" started-at="2026-12-29T23:57:54 EST" name="verifyIfUserIsAbleSearchPageSuccessfully" finished-at="2026-12-29T23:57:59 EST" duration-ms="4670" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyIfUserIsAbleToCreateNewPageSuccessfully -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:59 EST" name="closeBrowser" finished-at="2026-12-28T14:17:59 EST" duration-ms="0" status="PASS">
+        </test-method> <!-- verifyIfUserIsAbleSearchPageSuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f]" started-at="2026-12-29T23:57:59 EST" name="closeBrowser" finished-at="2026-12-29T23:57:59 EST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyIfUserIsAbleToCreateNewPageSuccessfully status=SUCCESS method=GroceryApp_ManagePagesTest.verifyIfUserIsAbleToCreateNewPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43] output={null}]]]>
+                <![CDATA[[TestResult name=verifyIfUserIsAbleSearchPageSuccessfully status=SUCCESS method=GroceryApp_ManagePagesTest.verifyIfUserIsAbleSearchPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:17:59 EST" name="initializeBrowser" finished-at="2026-12-28T14:18:04 EST" duration-ms="4371" status="PASS">
+        <test-method is-config="true" signature="initializeBrowser(java.lang.String)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f]" started-at="2026-12-29T23:57:59 EST" name="initializeBrowser" finished-at="2026-12-29T23:58:04 EST" duration-ms="5061" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -44,15 +44,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeBrowser -->
-        <test-method signature="verifyIfUserIsAbleSearchPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:18:04 EST" name="verifyIfUserIsAbleSearchPageSuccessfully" finished-at="2026-12-28T14:18:08 EST" duration-ms="4399" status="PASS">
+        <test-method signature="verifyIfUserIsAbleToCreateNewPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f]" started-at="2026-12-29T23:58:04 EST" name="verifyIfUserIsAbleToCreateNewPageSuccessfully" finished-at="2026-12-29T23:58:09 EST" duration-ms="4594" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyIfUserIsAbleSearchPageSuccessfully -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43]" started-at="2026-12-28T14:18:08 EST" name="closeBrowser" finished-at="2026-12-28T14:18:08 EST" duration-ms="0" status="PASS">
+        </test-method> <!-- verifyIfUserIsAbleToCreateNewPageSuccessfully -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f]" started-at="2026-12-29T23:58:09 EST" name="closeBrowser" finished-at="2026-12-29T23:58:09 EST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyIfUserIsAbleSearchPageSuccessfully status=SUCCESS method=GroceryApp_ManagePagesTest.verifyIfUserIsAbleSearchPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@7e057f43] output={null}]]]>
+                <![CDATA[[TestResult name=verifyIfUserIsAbleToCreateNewPageSuccessfully status=SUCCESS method=GroceryApp_ManagePagesTest.verifyIfUserIsAbleToCreateNewPageSuccessfully()[pri:0, instance:groceryApplication_TestScripts.GroceryApp_ManagePagesTest@4d15107f] output={null}]]]>
               </value>
             </param>
           </params>

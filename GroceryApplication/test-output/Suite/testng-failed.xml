@@ -10,9 +10,8 @@
       <class name="groceryApplication_TestScripts.GroceryApp_ManagePagesTest">
         <methods>
           <include name="verifyIfUserIsAbleToCreateNewPageSuccessfully"/>
-          <include name="initializeBrowser"/>
           <include name="closeBrowser"/>
-          <include name="verifyIfUserIsAbleSearchPageSuccessfully"/>
+          <include name="initializeBrowser"/>
         </methods>
       </class> <!-- groceryApplication_TestScripts.GroceryApp_ManagePagesTest -->
     </classes>

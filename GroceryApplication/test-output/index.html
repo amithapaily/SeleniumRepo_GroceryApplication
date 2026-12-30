@@ -161,12 +161,7 @@
   &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;groceryApplication_TestScripts.GroceryApp_ManagePagesTest&quot;&gt;
-        &lt;methods&gt;
-          &lt;include name=&quot;verifyIfUserIsAbleToCreateNewPageSuccessfully&quot;/&gt;
-          &lt;include name=&quot;verifyIfUserIsAbleSearchPageSuccessfully&quot;/&gt;
-        &lt;/methods&gt;
-      &lt;/class&gt; &lt;!-- groceryApplication_TestScripts.GroceryApp_ManagePagesTest --&gt;
+      &lt;class name=&quot;groceryApplication_TestScripts.GroceryApp_ManagePagesTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
@@ -208,13 +203,13 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(2);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verifyIfUserIsAbleToCreateNewPageSuccessfully')
+data.setCell(0, 1, 'verifyIfUserIsAbleSearchPageSuccessfully')
 data.setCell(0, 2, 'groceryApplication_TestScripts.GroceryApp_ManagePagesTest')
-data.setCell(0, 3, 5162);
+data.setCell(0, 3, 4670);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'verifyIfUserIsAbleSearchPageSuccessfully')
+data.setCell(1, 1, 'verifyIfUserIsAbleToCreateNewPageSuccessfully')
 data.setCell(1, 2, 'groceryApplication_TestScripts.GroceryApp_ManagePagesTest')
-data.setCell(1, 3, 4399);
+data.setCell(1, 3, 4594);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
@@ -251,24 +246,24 @@ return data;
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">verifyIfUserIsAbleToCreateNewPageSuccessfully</span>
-                <span class="method-start">4740 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">closeBrowser([TestResult name=verifyIfUserIsAbleToCreateNewPageSuccessfully status=SUCCESS method=GroceryApp_Mana...)</span>
-                <span class="method-start">9906 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="configuration-method before">
-                <span class="method-name">initializeBrowser(chrome)</span>
-                <span class="method-start">9907 ms</span>
-              </div> <!-- configuration-method before -->
-              <div class="test-method">
                 <span class="method-name">verifyIfUserIsAbleSearchPageSuccessfully</span>
-                <span class="method-start">14278 ms</span>
+                <span class="method-start">5180 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">closeBrowser([TestResult name=verifyIfUserIsAbleSearchPageSuccessfully status=SUCCESS method=GroceryApp_ManagePag...)</span>
-                <span class="method-start">18679 ms</span>
+                <span class="method-start">9854 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser(chrome)</span>
+                <span class="method-start">9855 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyIfUserIsAbleToCreateNewPageSuccessfully</span>
+                <span class="method-start">14916 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser([TestResult name=verifyIfUserIsAbleToCreateNewPageSuccessfully status=SUCCESS method=GroceryApp_Mana...)</span>
+                <span class="method-start">19512 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

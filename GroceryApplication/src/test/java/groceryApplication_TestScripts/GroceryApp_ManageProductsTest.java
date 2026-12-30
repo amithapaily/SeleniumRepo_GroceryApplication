@@ -14,6 +14,9 @@ import groceryApplication_Utilities.GroceryApp_ExcelUtilities;
 
 public class GroceryApp_ManageProductsTest extends GroceryApp_Base
 {
+	GroceryApp_LoginPage loginPage;
+	GroceryApp_HomePage homePage;
+	
 	@Test
 	public void verifyUserIsAbleToCreateNewProductSuccessfully() throws IOException, InterruptedException
 	{
@@ -25,12 +28,11 @@ public class GroceryApp_ManageProductsTest extends GroceryApp_Base
 		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
 		
 		//Performing login operation
-		loginPage.enterUserName(userNameValue);
-		loginPage.enterPassword(passwordValue);
-		loginPage.clickLoginButton();
+		loginPage.enterUserName(userNameValue).enterPassword(passwordValue);
+		homePage=loginPage.clickLoginButton();
 		
 		//Creating object of HomePage
-		GroceryApp_HomePage homePage=new GroceryApp_HomePage(driver);
+		//GroceryApp_HomePage homePage=new GroceryApp_HomePage(driver);
 		homePage.clickManageProductsLink();
 		
 		//Creating object of ManageProductsPage
@@ -59,29 +61,13 @@ public class GroceryApp_ManageProductsTest extends GroceryApp_Base
 		
 		
 		
-		manageProductsPage.clickNewButton();
-		manageProductsPage.enterTitleField(title);
-		manageProductsPage.selectProductType(productType);
-		manageProductsPage.enterTagTextField(tag);
-		manageProductsPage.selectCategory(category);
+		manageProductsPage.clickNewButton().enterTitleField(title).selectProductType(productType).enterTagTextField(tag).selectCategory(category);
 		Thread.sleep(1000);
 		manageProductsPage.selectSubCategory(subCategory);
 		Thread.sleep(1000);
-		manageProductsPage.selectGroup(group);
-		manageProductsPage.selectPriceType(priceType);
-		manageProductsPage.enterWeightValue(weightValue);
-		manageProductsPage.selectWeightUnit(weightUnit);
-		manageProductsPage.enterMaximumQuantityCanEnter(maxQuantity);
-		manageProductsPage.enterPrice(price);
-		manageProductsPage.enterMrp(mrp);
-		manageProductsPage.enterStockAvailabiliy(stockAvailability);
-		manageProductsPage.enterPurchasePrice(purchasePrice);
-		manageProductsPage.selectUnlimitedCheckBox(unlimitedStockCheckBoxSelectionDecision);
-		manageProductsPage.enterDescription(description);
-		manageProductsPage.selectStockRadioButton(chooseStock);
-		manageProductsPage.selectFeaturedRadioButton(chooseFeatured);
-		manageProductsPage.selectComboPackRadioButton(chooseComboPack);
-		manageProductsPage.clickSaveButton();
+		manageProductsPage.selectGroup(group).selectPriceType(priceType).enterWeightValue(weightValue).selectWeightUnit(weightUnit).enterMaximumQuantityCanEnter(maxQuantity).enterPrice(price).enterMrp(mrp).enterStockAvailabiliy(stockAvailability).enterPurchasePrice(purchasePrice).selectUnlimitedCheckBox(unlimitedStockCheckBoxSelectionDecision).enterDescription(description);
+		manageProductsPage.selectStockRadioButton(chooseStock).selectFeaturedRadioButton(chooseFeatured);
+		manageProductsPage.selectComboPackRadioButton(chooseComboPack).clickSaveButton();
 		boolean isSuccessMessageDislayed=manageProductsPage.verifyProductCreatedSuccessfullyMessageIsDisplayed();
 		Assert.assertTrue(isSuccessMessageDislayed,GroceryApp_Constant.NEW_PRODUCT_CREATION_ERROR);
 	}
@@ -97,12 +83,11 @@ public class GroceryApp_ManageProductsTest extends GroceryApp_Base
 		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
 		
 		//Performing login operation
-		loginPage.enterUserName(userNameValue);
-		loginPage.enterPassword(passwordValue);
-		loginPage.clickLoginButton();
+		loginPage.enterUserName(userNameValue).enterPassword(passwordValue);
+		homePage=loginPage.clickLoginButton();
 		
 		//Creating object of HomePage
-		GroceryApp_HomePage homePage=new GroceryApp_HomePage(driver);
+		//GroceryApp_HomePage homePage=new GroceryApp_HomePage(driver);
 		homePage.clickManageProductsLink();
 		
 		//Creating object of ManageProductsPage
@@ -114,13 +99,9 @@ public class GroceryApp_ManageProductsTest extends GroceryApp_Base
 		String searchCategory=GroceryApp_ExcelUtilities.readStringData(21,1,"ManageProductsData");
 		String searchSubCategory=GroceryApp_ExcelUtilities.readStringData(22,1,"ManageProductsData");
 		
-		manageProductsPage.clickSearchButton();
-		manageProductsPage.enterSearchTitle(searchTitleValue);
-		manageProductsPage.enterSearchProductCode(searchProductCode);
-		manageProductsPage.selectSearchCategory(searchCategory);
+		manageProductsPage.clickSearchButton().enterSearchTitle(searchTitleValue).enterSearchProductCode(searchProductCode).selectSearchCategory(searchCategory);
 		Thread.sleep(1000);
-		manageProductsPage.selectSearchSubCategory(searchSubCategory);
-		manageProductsPage.clickSearchSubmitButton();
+		manageProductsPage.selectSearchSubCategory(searchSubCategory).clickSearchSubmitButton();
 		Thread.sleep(5000);
 		String actualSearchTitle=manageProductsPage.getProductTitleFromSearchResults();
 		Assert.assertTrue(actualSearchTitle.contains(searchTitleValue),GroceryApp_Constant.SEARCH_PRODUCT_ERROR);

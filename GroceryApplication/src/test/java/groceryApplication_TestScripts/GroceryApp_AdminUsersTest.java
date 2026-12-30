@@ -15,6 +15,7 @@ import groceryApplication_Utilities.GroceryApp_RandomDataUtilities;
 
 public class GroceryApp_AdminUsersTest extends GroceryApp_Base
 {
+	
 	GroceryApp_HomePage homePage;
 	
 	@Test(description="User is trying to create a new admin user")

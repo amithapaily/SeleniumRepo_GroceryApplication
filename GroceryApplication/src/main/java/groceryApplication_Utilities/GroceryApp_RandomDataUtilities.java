@@ -33,5 +33,8 @@ public class GroceryApp_RandomDataUtilities
 	{
 		return fakerObject.address().fullAddress();
 	}
-	
+	public String generateRandomTitle()
+	{
+		return fakerObject.book().title();
+	}
 }

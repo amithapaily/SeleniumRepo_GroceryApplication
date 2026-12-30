@@ -16,44 +16,52 @@ public class GroceryApp_ManageDeliveryBoyPage
 	}
 	
 	@FindBy(xpath="//a[contains(text(),'New')]")WebElement NewButton;
-	public void clickNewButton()
+	public GroceryApp_ManageDeliveryBoyPage clickNewButton()
 	{
 		NewButton.click();
+		return this;
 	}
 	@FindBy(id="name")WebElement DeliveryBoyNameTextBox;
-	public void enterNewDeliveryBoyName(String newDeliveryBoyName)
+	public GroceryApp_ManageDeliveryBoyPage enterNewDeliveryBoyName(String newDeliveryBoyName)
 	{
 		DeliveryBoyNameTextBox.sendKeys(newDeliveryBoyName);
+		return this;
 	}
 	@FindBy(id="email")WebElement DeliveryBoyEmailTextBox;
-	public void enterNewDeliveryBoyEmail(String newDeliveryBoyEmail)
+	public GroceryApp_ManageDeliveryBoyPage enterNewDeliveryBoyEmail(String newDeliveryBoyEmail)
 	{
 		DeliveryBoyEmailTextBox.sendKeys(newDeliveryBoyEmail);
+		return this;
 	}
 	@FindBy(id="phone")WebElement DeliveryBoyPhoneTextBox;
-	public void enterNewDeliveryBoyPhone(String newDeliveryBoyPhone)
+	public GroceryApp_ManageDeliveryBoyPage enterNewDeliveryBoyPhone(String newDeliveryBoyPhone)
 	{
 		DeliveryBoyPhoneTextBox.sendKeys(newDeliveryBoyPhone);
+		return this;
 	}
 	@FindBy(id="address")WebElement DeliveryBoyAddressTextBox;
-	public void enterNewDeliveryBoyAddress(String newDeliveryBoyAddress)
+	public GroceryApp_ManageDeliveryBoyPage enterNewDeliveryBoyAddress(String newDeliveryBoyAddress)
 	{
 		DeliveryBoyAddressTextBox.sendKeys(newDeliveryBoyAddress);
+		return this;
 	}
 	@FindBy(id="username")WebElement DeliveryBoyUsernameTextBox;
-	public void enterNewDeliveryBoyUsername(String newDeliveryBoyUsername)
+	public GroceryApp_ManageDeliveryBoyPage enterNewDeliveryBoyUsername(String newDeliveryBoyUsername)
 	{
 		DeliveryBoyUsernameTextBox.sendKeys(newDeliveryBoyUsername);
+		return this;
 	}
 	@FindBy(id="password")WebElement DeliveryBoyPasswordTextBox;
-	public void enterNewDeliveryBoyPassword(String newDeliveryBoyPassword)
+	public GroceryApp_ManageDeliveryBoyPage enterNewDeliveryBoyPassword(String newDeliveryBoyPassword)
 	{
 		DeliveryBoyPasswordTextBox.sendKeys(newDeliveryBoyPassword);
+		return this;
 	}
 	@FindBy(xpath="//button[@Type='submit']")WebElement SaveButton;
-	public void clickSaveButton()
+	public GroceryApp_ManageDeliveryBoyPage clickSaveButton()
 	{
 		SaveButton.click();
+		return this;
 	}
 	@FindBy(xpath="//div[contains(@class,'alert-success')]")WebElement DeliveryBoyCreatedSuccessfullyMessage;
 	public boolean verifyDeliveryBoyCreatedSuccessfullyMessageIsDisplayed()
@@ -61,29 +69,34 @@ public class GroceryApp_ManageDeliveryBoyPage
 		return DeliveryBoyCreatedSuccessfullyMessage.isDisplayed();
 	}
 	@FindBy(xpath="//a[contains(text(),'Search')]")WebElement SearchButton;
-	public void clickSearchButton()
+	public GroceryApp_ManageDeliveryBoyPage clickSearchButton()
 	{
 		SearchButton.click();
+		return this;
 	}
 	@FindBy(id="un")WebElement SearchDeliveryBoyNameTextBox;
-	public void enterSearchDeliveryBoyName(String searchDeliveryBoyName)
+	public GroceryApp_ManageDeliveryBoyPage enterSearchDeliveryBoyName(String searchDeliveryBoyName)
 	{
 		SearchDeliveryBoyNameTextBox.sendKeys(searchDeliveryBoyName);
+		return this;
 	}
 	@FindBy(id="ut")WebElement SearchDeliveryBoyEmailTextBox;
-	public void enterSearchDeliveryBoyEmail(String searchDeliveryBoyEmail)
+	public GroceryApp_ManageDeliveryBoyPage enterSearchDeliveryBoyEmail(String searchDeliveryBoyEmail)
 	{
 		SearchDeliveryBoyEmailTextBox.sendKeys(searchDeliveryBoyEmail);
+		return this;
 	}
 	@FindBy(id="ph")WebElement SearchDeliveryBoyPhoneTextBox;
-	public void enterSearchDeliveryBoyPhone(String searchDeliveryBoyPhone)
+	public GroceryApp_ManageDeliveryBoyPage enterSearchDeliveryBoyPhone(String searchDeliveryBoyPhone)
 	{
 		SearchDeliveryBoyPhoneTextBox.sendKeys(searchDeliveryBoyPhone);
+		return this;
 	}
 	@FindBy(xpath="//button[@type=\"submit\"]")WebElement SearchSubmitButton;
-	public void clickSearchSubmitButton()
+	public GroceryApp_ManageDeliveryBoyPage clickSearchSubmitButton()
 	{
 		SearchSubmitButton.click();
+		return this;
 	}
 	@FindBy(xpath="//table[@class='table table-bordered table-hover table-sm']/tbody/tr[1]/td[1]")WebElement DeliveryBoyNameFromSearchResults;
 	@FindBy(xpath="//table[@class='table table-bordered table-hover table-sm']/tbody/tr[1]/td[2]")WebElement DeliveryBoyEmailFromSearchResults;

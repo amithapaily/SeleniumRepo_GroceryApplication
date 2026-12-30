@@ -19,18 +19,20 @@ public WebDriver driver;
 	}
 	
 	@FindBy(xpath="//a[contains(text(),'New')]")WebElement NewButton;
-	public void clickNewButton()
+	public groceryApp_ManageProductsPage clickNewButton()
 	{
 		NewButton.click();
+		return this;
 	}
 	
 	@FindBy(id="title")WebElement TitleTextField;
-	public void enterTitleField(String title)
+	public groceryApp_ManageProductsPage enterTitleField(String title)
 	{
 		TitleTextField.sendKeys(title);
+		return this;
 	}
 	
-	public void selectProductType(String productType) 
+	public groceryApp_ManageProductsPage selectProductType(String productType) 
 	{
 		WebElement productTypeRadioButton = driver.findElement(By.xpath("//input[@value='" + productType + "']"));
 
@@ -38,36 +40,41 @@ public WebDriver driver;
 	    {
 	        productTypeRadioButton.click();
 	    }
+	    return this;
 	}
 	
 	@FindBy(id="tag")WebElement TagTextField;
-	public void enterTagTextField(String tag)
+	public groceryApp_ManageProductsPage enterTagTextField(String tag)
 	{
 		TagTextField.sendKeys(tag);
+		return this;
 	}
 	
 	@FindBy(id="cat_id")WebElement CategoryDropdown;
-	public void selectCategory(String category)
+	public groceryApp_ManageProductsPage selectCategory(String category)
 	{
 		Select select=new Select(CategoryDropdown);
 		select.selectByVisibleText(category);
+		return this;
 	}
 	
 	@FindBy(xpath="//select[@id='sub_id']")WebElement SubCategoryDropdown;
-	public void selectSubCategory(String subCategory)
+	public groceryApp_ManageProductsPage selectSubCategory(String subCategory)
 	{
 		Select select=new Select(SubCategoryDropdown);
 		select.selectByVisibleText(subCategory);
+		return this;
 	}
 	
 	@FindBy(xpath="//select[@id='grp_id']")WebElement GroupDropdown;
-	public void selectGroup(String group)
+	public groceryApp_ManageProductsPage selectGroup(String group)
 	{
 		Select select=new Select(GroupDropdown);
 		select.selectByVisibleText(group);
+		return this;
 	}
 	
-	public void selectPriceType(String priceType) 
+	public groceryApp_ManageProductsPage selectPriceType(String priceType) 
 	{
 		WebElement priceTypeRadioButton = driver.findElement(By.xpath("//input[@value='" + priceType + "']"));
 
@@ -75,52 +82,60 @@ public WebDriver driver;
 	    {
 	    	priceTypeRadioButton.click();
 	    }
+	    return this;
 	}
 	
 	@FindBy(id="m_weight")WebElement WeightValueTextField;
-	public void enterWeightValue(String weightValue)
+	public groceryApp_ManageProductsPage enterWeightValue(String weightValue)
 	{
 		WeightValueTextField.sendKeys(weightValue);
+		return this;
 	}
 	
 	@FindBy(xpath="//select[@id='w_unit']")WebElement WeightUnitDropdown;
-	public void selectWeightUnit(String weightUnit)
+	public groceryApp_ManageProductsPage selectWeightUnit(String weightUnit)
 	{
 		Select select=new Select(WeightUnitDropdown);
 		select.selectByVisibleText(weightUnit);
+		return this;
 	}
 	
 	@FindBy(id="max_weight")WebElement MaximumQuantityCanOrderTextField;
-	public void enterMaximumQuantityCanEnter(String maxQuantity)
+	public groceryApp_ManageProductsPage enterMaximumQuantityCanEnter(String maxQuantity)
 	{
 		MaximumQuantityCanOrderTextField.sendKeys(maxQuantity);
+		return this;
 	}
 	
 	@FindBy(id="w_price")WebElement PriceTextField;
-	public void enterPrice(String price)
+	public groceryApp_ManageProductsPage enterPrice(String price)
 	{
 		PriceTextField.sendKeys(price);
+		return this;
 	}
 	
 	@FindBy(id="w_mrp")WebElement MRPTextField;
-	public void enterMrp(String mrp)
+	public groceryApp_ManageProductsPage enterMrp(String mrp)
 	{
 		MRPTextField.sendKeys(mrp);
+		return this;
 	}
 	
 	@FindBy(id="w_stock")WebElement StockAvailabilityTextField;
-	public void enterStockAvailabiliy(String stockAvailability)
+	public groceryApp_ManageProductsPage enterStockAvailabiliy(String stockAvailability)
 	{
 		StockAvailabilityTextField.sendKeys(stockAvailability);
+		return this;
 	}
 	
 	@FindBy(id="w_pp")WebElement PurchasePriceTextField;
-	public void enterPurchasePrice(String purchasePrice)
+	public groceryApp_ManageProductsPage enterPurchasePrice(String purchasePrice)
 	{
 		PurchasePriceTextField.sendKeys(purchasePrice);
+		return this;
 	}
 	
-	public void selectUnlimitedCheckBox(String unlimitedStockCheckBoxSelectionDecision)
+	public groceryApp_ManageProductsPage selectUnlimitedCheckBox(String unlimitedStockCheckBoxSelectionDecision)
 	{
 	    WebElement unlimitedCheckbox = driver.findElement(By.xpath("//input[@type='checkbox' and @name='unlimitw[]']"));
 
@@ -134,25 +149,28 @@ public WebDriver driver;
 	    {
 	        unlimitedCheckbox.click();
 	    }
+	    return this;
 	}
 	
 	@FindBy(xpath="//div[@class='note-editable card-block' and @role='textbox']")WebElement DescriptionTextField;
-	public void enterDescription(String description)
+	public groceryApp_ManageProductsPage enterDescription(String description)
 	{
 		DescriptionTextField.sendKeys(description);
+		return this;
 	}
 	
-	public void selectStockRadioButton(String chooseStock)
+	public groceryApp_ManageProductsPage selectStockRadioButton(String chooseStock)
 	{
 	    WebElement StockRadioButton = driver.findElement(By.xpath("//input[@type='radio' and @name='stock' and @value='"+chooseStock+"']"));
 
 	    if (!StockRadioButton.isSelected()) 
 	    {
-	    	StockRadioButton.click();
-	    }   
+	    	StockRadioButton.click();	
+	    }  
+	    return this;
 	}
 	
-	public void selectFeaturedRadioButton(String chooseFeatured)
+	public groceryApp_ManageProductsPage selectFeaturedRadioButton(String chooseFeatured)
 	{
 	    WebElement FeaturedRadioButton = driver.findElement(By.xpath("//input[@type='radio'and @name='featured' and @value='"+chooseFeatured+"']"));
 	    JavascriptExecutor js = (JavascriptExecutor) driver;
@@ -160,26 +178,29 @@ public WebDriver driver;
 	    if (!FeaturedRadioButton.isSelected()) 
 	    {
 	    	FeaturedRadioButton.click();
-	    }   
+	    }
+	    return this;
 	}
 	
-	public void selectComboPackRadioButton(String chooseComboPack)
+	public groceryApp_ManageProductsPage selectComboPackRadioButton(String chooseComboPack)
 	{
 	    WebElement ComboPackRadioButton = driver.findElement(By.xpath("//input[@type='radio' and @name='combo'and @value='"+chooseComboPack+"']"));
 
 	    if (!ComboPackRadioButton.isSelected()) 
 	    {
 	    	ComboPackRadioButton.click();
-	    }   
+	    } 
+	    return this;
 	}
 	
 	@FindBy(xpath="//button[@Type='submit' and contains(text(),'Save')]")WebElement SaveButton;
-	public void clickSaveButton()
+	public groceryApp_ManageProductsPage clickSaveButton()
 	{
 		JavascriptExecutor js = (JavascriptExecutor) driver;
 	    js.executeScript("arguments[0].scrollIntoView(true);", SaveButton);
 	    js.executeScript("arguments[0].click();", SaveButton);
 //		SaveButton.click();
+	    return this;
 	}
 	
 	@FindBy(xpath="//div[contains(@class,'alert-success')]")WebElement ProductCreatedSuccessfullyMessage;
@@ -191,42 +212,48 @@ public WebDriver driver;
 /* ------------------------------------SearchProduct------------------------------------------------------------------*/
 	
 	@FindBy(xpath="//a[contains(text(),'Search')]")WebElement SearchButton;
-	public void clickSearchButton()
+	public groceryApp_ManageProductsPage clickSearchButton()
 	{
 		SearchButton.click();
+		return this;
 	}
 	
 	@FindBy(xpath="//input[@name='un' and @placeholder='Title']")WebElement SearchTitleTextField;
-	public void enterSearchTitle(String searchTitleValue)
+	public groceryApp_ManageProductsPage enterSearchTitle(String searchTitleValue)
 	{
 		SearchTitleTextField.sendKeys(searchTitleValue);
+		return this;
 	}
 	
 	@FindBy(xpath="//input[@name='cd' and @placeholder='Product Code']")WebElement ProductCodeTextField;
 	
-	public void enterSearchProductCode(String searchProductCode)
+	public groceryApp_ManageProductsPage enterSearchProductCode(String searchProductCode)
 	{
 		ProductCodeTextField.sendKeys(searchProductCode);
+		return this;
 	}
 	
 	@FindBy(id="cat_id")WebElement SearchCategoryDropdown;
-	public void selectSearchCategory(String searchCategory)
+	public groceryApp_ManageProductsPage selectSearchCategory(String searchCategory)
 	{
 		Select select=new Select(SearchCategoryDropdown);
 		select.selectByVisibleText(searchCategory);
+		return this;
 	}
 	
 	@FindBy(xpath="//select[@id='sb']")WebElement SearchSubCategoryDropdown;
-	public void selectSearchSubCategory(String searchSubCategory)
+	public groceryApp_ManageProductsPage selectSearchSubCategory(String searchSubCategory)
 	{
 		Select select=new Select(SearchSubCategoryDropdown);
 		select.selectByVisibleText(searchSubCategory);
+		return this;
 	}
 	
 	@FindBy(xpath="//button[@type='submit' and contains(text(),'Search')]")WebElement SearchSubmitButton;
-	public void clickSearchSubmitButton()
+	public groceryApp_ManageProductsPage clickSearchSubmitButton()
 	{
 		SearchSubmitButton.click();
+		return this;
 	} 
 	
 	@FindBy(xpath="//table[@class='table table-bordered table-hover table-sm']/tbody/tr/td[1]")WebElement ProductTitleFromSearchResults;

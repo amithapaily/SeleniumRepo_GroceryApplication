@@ -15,6 +15,9 @@ import groceryApplication_Utilities.GroceryApp_RandomDataUtilities;
 
 public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 {
+	
+	GroceryApp_HomePage homePage;
+	
 	@Test(description="User is trying to create a new delivery boy")
 	public void verifyUserIsAbleToCreateNewDeliveryBoySuccessfully() throws IOException
 	{
@@ -26,9 +29,8 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
 		
 		//Performing login operation
-		loginPage.enterUserName(userNameValue);
-		loginPage.enterPassword(passwordValue);
-		loginPage.clickLoginButton();
+		loginPage.enterUserName(userNameValue).enterPassword(passwordValue);
+		homePage=loginPage.clickLoginButton();
 		
 		//Creating object of ManageDeliveryBoyPage
 		GroceryApp_ManageDeliveryBoyPage manageDeliveryBoyPage=new GroceryApp_ManageDeliveryBoyPage(driver);
@@ -43,17 +45,10 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		String newDeliveryBoyPassword=randomDataUtilities.generateRandomPassword();
 		
 		//creating object of homepage
-		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
-		homepage.clickManageDeliveryBoyLink();
+		//GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homePage.clickManageDeliveryBoyLink();
 		
-		manageDeliveryBoyPage.clickNewButton();
-		manageDeliveryBoyPage.enterNewDeliveryBoyName(newDeliveryBoyName);
-		manageDeliveryBoyPage.enterNewDeliveryBoyEmail(newDeliveryBoyEmail);
-		manageDeliveryBoyPage.enterNewDeliveryBoyPhone(newDeliveryBoyPhone);
-		manageDeliveryBoyPage.enterNewDeliveryBoyAddress(newDeliveryBoyAddress);
-		manageDeliveryBoyPage.enterNewDeliveryBoyUsername(newDeliveryBoyUsername);
-		manageDeliveryBoyPage.enterNewDeliveryBoyPassword(newDeliveryBoyPassword);
-		manageDeliveryBoyPage.clickSaveButton();
+		manageDeliveryBoyPage.clickNewButton().enterNewDeliveryBoyName(newDeliveryBoyName).enterNewDeliveryBoyEmail(newDeliveryBoyEmail).enterNewDeliveryBoyPhone(newDeliveryBoyPhone).enterNewDeliveryBoyAddress(newDeliveryBoyAddress).enterNewDeliveryBoyUsername(newDeliveryBoyUsername).enterNewDeliveryBoyPassword(newDeliveryBoyPassword).clickSaveButton();
 		boolean isSuccessMessageDislayed=manageDeliveryBoyPage.verifyDeliveryBoyCreatedSuccessfullyMessageIsDisplayed();
 		Assert.assertTrue(isSuccessMessageDislayed,GroceryApp_Constant.NEW_DELIVERY_BOY_CREATION_ERROR);	
 	}
@@ -68,9 +63,8 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 		String passwordValue=GroceryApp_ExcelUtilities.readStringData(0,1,"LoginData");
 		
 		//Performing login operation
-		loginPage.enterUserName(userNameValue);
-		loginPage.enterPassword(passwordValue);
-		loginPage.clickLoginButton();
+		loginPage.enterUserName(userNameValue).enterPassword(passwordValue);
+		homePage=loginPage.clickLoginButton();
 		
 		//Creating object of ManageDeliveryBoyPage
 		GroceryApp_ManageDeliveryBoyPage manageDeliveryBoyPage=new GroceryApp_ManageDeliveryBoyPage(driver);
@@ -82,14 +76,10 @@ public class GroceryApp_ManageDeliveryBoyTest extends GroceryApp_Base
 //		System.out.println(searchDeliveryBoyPhone);
 		
 		//creating object of homepage
-		GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
-		homepage.clickManageDeliveryBoyLink();
+		//GroceryApp_HomePage homepage=new GroceryApp_HomePage(driver);
+		homePage.clickManageDeliveryBoyLink();
 		
-		manageDeliveryBoyPage.clickSearchButton();
-		manageDeliveryBoyPage.enterSearchDeliveryBoyName(searchDeliveryBoyName);
-		manageDeliveryBoyPage.enterSearchDeliveryBoyEmail(searchDeliveryBoyEmail);
-		manageDeliveryBoyPage.enterSearchDeliveryBoyPhone(searchDeliveryBoyPhone);
-		manageDeliveryBoyPage.clickSearchSubmitButton();
+		manageDeliveryBoyPage.clickSearchButton().enterSearchDeliveryBoyName(searchDeliveryBoyName).enterSearchDeliveryBoyEmail(searchDeliveryBoyEmail).enterSearchDeliveryBoyPhone(searchDeliveryBoyPhone).clickSearchSubmitButton();
 		Thread.sleep(5000);
 		String actualDeliveryBoyName=manageDeliveryBoyPage.getDeliveryBoyNameFromSearchResults();
 		Assert.assertEquals(actualDeliveryBoyName, searchDeliveryBoyName,GroceryApp_Constant.SEARCH_DELIVERY_BOY_NAME_ERROR);
